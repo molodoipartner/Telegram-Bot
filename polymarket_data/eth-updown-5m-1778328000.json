@@ -1,0 +1,43 @@
+{
+  "event": {
+    "slug": "eth-updown-5m-1778328000",
+    "title": "Ethereum Up or Down - May 9, 8:00AM-8:05AM ET",
+    "url": "https://polymarket.com/event/eth-updown-5m-1778328000",
+    "window_size_seconds": 300,
+    "window_start_ts": 1778328000,
+    "window_start_utc": "2026-05-09T12:00:00+00:00",
+    "downloaded_at": "2026-05-09T12:15:17.638081+00:00"
+  },
+  "markets": [
+    {
+      "question": "Ethereum Up or Down - May 9, 8:00AM-8:05AM ET",
+      "market_id": "2189040",
+      "tokens": [
+        {
+          "token_id": "115053867220757451650089737538909639367707949964679530497375565373139963730802",
+          "label": "YES",
+          "market_info": {},
+          "price_history": [
+            {
+              "t": 1778328009,
+              "p": 0.465
+            }
+          ],
+          "trades": []
+        },
+        {
+          "token_id": "34973063894051369687783517423025355712273736423024645857819126242534543687782",
+          "label": "NO",
+          "market_info": {},
+          "price_history": [
+            {
+              "t": 1778328008,
+              "p": 0.535
+            }
+          ],
+          "trades": []
+        }
+      ]
+    }
+  ]
+}
