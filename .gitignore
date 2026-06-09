@@ -1,3 +1,7 @@
 __pycache__/
 *.pyc
 .env
+.venv/
+.pytest_cache/
+telegram_bot/data/users.json
+scripts/user_data/data/users.json
