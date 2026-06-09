@@ -1,0 +1,7 @@
+from pathlib import Path
+
+
+PACKAGE_DIR = Path(__file__).resolve().parent
+DATA_DIR = PACKAGE_DIR / "data"
+IMAGES_DIR = PACKAGE_DIR / "images"
+FONTS_DIR = PACKAGE_DIR / "fonts"

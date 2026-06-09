@@ -1,0 +1,3733 @@
+[
+    {
+        "start_time": "2026-05-02 23:45:00",
+        "end_time": "2026-05-03 00:00:00",
+        "open_price": 2317.0,
+        "close_price": 2315.86,
+        "volatility_index": 6.905928307854303e-05
+    },
+    {
+        "start_time": "2026-05-03 00:00:00",
+        "end_time": "2026-05-03 00:15:00",
+        "open_price": 2315.86,
+        "close_price": 2312.33,
+        "volatility_index": 0.0001382026742218212
+    },
+    {
+        "start_time": "2026-05-03 00:15:00",
+        "end_time": "2026-05-03 00:30:00",
+        "open_price": 2312.33,
+        "close_price": 2314.73,
+        "volatility_index": 0.000393401234674573
+    },
+    {
+        "start_time": "2026-05-03 00:30:00",
+        "end_time": "2026-05-03 00:45:00",
+        "open_price": 2314.73,
+        "close_price": 2312.65,
+        "volatility_index": 0.0002895957330011356
+    },
+    {
+        "start_time": "2026-05-03 00:45:00",
+        "end_time": "2026-05-03 01:00:00",
+        "open_price": 2312.65,
+        "close_price": 2312.71,
+        "volatility_index": 0.00010808941156126295
+    },
+    {
+        "start_time": "2026-05-03 01:00:00",
+        "end_time": "2026-05-03 01:15:00",
+        "open_price": 2312.71,
+        "close_price": 2308.42,
+        "volatility_index": 0.000363284088157112
+    },
+    {
+        "start_time": "2026-05-03 01:15:00",
+        "end_time": "2026-05-03 01:30:00",
+        "open_price": 2308.42,
+        "close_price": 2306.32,
+        "volatility_index": 0.00034671959919196915
+    },
+    {
+        "start_time": "2026-05-03 01:30:00",
+        "end_time": "2026-05-03 01:45:00",
+        "open_price": 2306.32,
+        "close_price": 2303.64,
+        "volatility_index": 0.00012140131807159005
+    },
+    {
+        "start_time": "2026-05-03 01:45:00",
+        "end_time": "2026-05-03 02:00:00",
+        "open_price": 2303.64,
+        "close_price": 2302.54,
+        "volatility_index": 0.0002561653351857984
+    },
+    {
+        "start_time": "2026-05-03 02:00:00",
+        "end_time": "2026-05-03 02:15:00",
+        "open_price": 2302.54,
+        "close_price": 2301.7,
+        "volatility_index": 0.0005773897641384584
+    },
+    {
+        "start_time": "2026-05-03 02:15:00",
+        "end_time": "2026-05-03 02:30:00",
+        "open_price": 2301.7,
+        "close_price": 2298.4,
+        "volatility_index": 0.00013914071909670866
+    },
+    {
+        "start_time": "2026-05-03 02:30:00",
+        "end_time": "2026-05-03 02:45:00",
+        "open_price": 2298.4,
+        "close_price": 2299.5,
+        "volatility_index": 0.0002174641075490813
+    },
+    {
+        "start_time": "2026-05-03 02:45:00",
+        "end_time": "2026-05-03 03:00:00",
+        "open_price": 2299.5,
+        "close_price": 2302.19,
+        "volatility_index": 7.391818561286456e-05
+    },
+    {
+        "start_time": "2026-05-03 03:00:00",
+        "end_time": "2026-05-03 03:15:00",
+        "open_price": 2302.19,
+        "close_price": 2299.38,
+        "volatility_index": 5.6480483820564586e-05
+    },
+    {
+        "start_time": "2026-05-03 03:15:00",
+        "end_time": "2026-05-03 03:30:00",
+        "open_price": 2299.38,
+        "close_price": 2299.11,
+        "volatility_index": 0.0002521772023112989
+    },
+    {
+        "start_time": "2026-05-03 03:30:00",
+        "end_time": "2026-05-03 03:45:00",
+        "open_price": 2299.11,
+        "close_price": 2299.42,
+        "volatility_index": 0.0001739236301341318
+    },
+    {
+        "start_time": "2026-05-03 03:45:00",
+        "end_time": "2026-05-03 04:00:00",
+        "open_price": 2299.42,
+        "close_price": 2300.82,
+        "volatility_index": 4.344463849559332e-06
+    },
+    {
+        "start_time": "2026-05-03 04:00:00",
+        "end_time": "2026-05-03 04:15:00",
+        "open_price": 2300.82,
+        "close_price": 2299.79,
+        "volatility_index": 0.00020423860283402817
+    },
+    {
+        "start_time": "2026-05-03 04:15:00",
+        "end_time": "2026-05-03 04:30:00",
+        "open_price": 2299.79,
+        "close_price": 2302.74,
+        "volatility_index": 0.00014789682021820738
+    },
+    {
+        "start_time": "2026-05-03 04:30:00",
+        "end_time": "2026-05-03 04:45:00",
+        "open_price": 2302.74,
+        "close_price": 2300.7,
+        "volatility_index": 3.9084213451778815e-05
+    },
+    {
+        "start_time": "2026-05-03 04:45:00",
+        "end_time": "2026-05-03 05:00:00",
+        "open_price": 2300.7,
+        "close_price": 2300.57,
+        "volatility_index": 0.0006515139011349369
+    },
+    {
+        "start_time": "2026-05-03 05:00:00",
+        "end_time": "2026-05-03 05:15:00",
+        "open_price": 2300.57,
+        "close_price": 2303.04,
+        "volatility_index": 0.00016520877171632975
+    },
+    {
+        "start_time": "2026-05-03 05:15:00",
+        "end_time": "2026-05-03 05:30:00",
+        "open_price": 2303.04,
+        "close_price": 2301.76,
+        "volatility_index": 0.00022149356148626342
+    },
+    {
+        "start_time": "2026-05-03 05:30:00",
+        "end_time": "2026-05-03 05:45:00",
+        "open_price": 2301.76,
+        "close_price": 2300.85,
+        "volatility_index": 7.81864224932427e-05
+    },
+    {
+        "start_time": "2026-05-03 05:45:00",
+        "end_time": "2026-05-03 06:00:00",
+        "open_price": 2300.85,
+        "close_price": 2303.03,
+        "volatility_index": 0.00019118548033181249
+    },
+    {
+        "start_time": "2026-05-03 06:00:00",
+        "end_time": "2026-05-03 06:15:00",
+        "open_price": 2303.03,
+        "close_price": 2300.24,
+        "volatility_index": 3.47413721972778e-05
+    },
+    {
+        "start_time": "2026-05-03 06:15:00",
+        "end_time": "2026-05-03 06:30:00",
+        "open_price": 2300.24,
+        "close_price": 2299.93,
+        "volatility_index": 4.3468622175080185e-06
+    },
+    {
+        "start_time": "2026-05-03 06:30:00",
+        "end_time": "2026-05-03 06:45:00",
+        "open_price": 2299.93,
+        "close_price": 2300.71,
+        "volatility_index": 0.0001608884521226983
+    },
+    {
+        "start_time": "2026-05-03 06:45:00",
+        "end_time": "2026-05-03 07:00:00",
+        "open_price": 2300.71,
+        "close_price": 2303.31,
+        "volatility_index": 6.520151615263536e-05
+    },
+    {
+        "start_time": "2026-05-03 07:00:00",
+        "end_time": "2026-05-03 07:15:00",
+        "open_price": 2303.31,
+        "close_price": 2306.6,
+        "volatility_index": 6.078235575057711e-05
+    },
+    {
+        "start_time": "2026-05-03 07:15:00",
+        "end_time": "2026-05-03 07:30:00",
+        "open_price": 2306.6,
+        "close_price": 2310.02,
+        "volatility_index": 0.00028174874946906847
+    },
+    {
+        "start_time": "2026-05-03 07:30:00",
+        "end_time": "2026-05-03 07:45:00",
+        "open_price": 2310.02,
+        "close_price": 2309.35,
+        "volatility_index": 0.00044557496474317837
+    },
+    {
+        "start_time": "2026-05-03 07:45:00",
+        "end_time": "2026-05-03 08:00:00",
+        "open_price": 2309.35,
+        "close_price": 2308.4,
+        "volatility_index": 0.0009471539968601839
+    },
+    {
+        "start_time": "2026-05-03 08:00:00",
+        "end_time": "2026-05-03 08:15:00",
+        "open_price": 2308.4,
+        "close_price": 2309.86,
+        "volatility_index": 4.332305132925818e-05
+    },
+    {
+        "start_time": "2026-05-03 08:15:00",
+        "end_time": "2026-05-03 08:30:00",
+        "open_price": 2309.86,
+        "close_price": 2307.82,
+        "volatility_index": 1.2987518994145297e-05
+    },
+    {
+        "start_time": "2026-05-03 08:30:00",
+        "end_time": "2026-05-03 08:45:00",
+        "open_price": 2307.82,
+        "close_price": 2309.22,
+        "volatility_index": 0.00010399469627064839
+    },
+    {
+        "start_time": "2026-05-03 08:45:00",
+        "end_time": "2026-05-03 09:00:00",
+        "open_price": 2309.22,
+        "close_price": 2307.14,
+        "volatility_index": 0.0002859024119765685
+    },
+    {
+        "start_time": "2026-05-03 09:00:00",
+        "end_time": "2026-05-03 09:15:00",
+        "open_price": 2307.14,
+        "close_price": 2307.28,
+        "volatility_index": 0.00019500949046180605
+    },
+    {
+        "start_time": "2026-05-03 09:15:00",
+        "end_time": "2026-05-03 09:30:00",
+        "open_price": 2307.28,
+        "close_price": 2311.06,
+        "volatility_index": 0.00023830362481480627
+    },
+    {
+        "start_time": "2026-05-03 09:30:00",
+        "end_time": "2026-05-03 09:45:00",
+        "open_price": 2311.06,
+        "close_price": 2315.01,
+        "volatility_index": 8.217602103699484e-05
+    },
+    {
+        "start_time": "2026-05-03 09:45:00",
+        "end_time": "2026-05-03 10:00:00",
+        "open_price": 2315.01,
+        "close_price": 2315.31,
+        "volatility_index": 0.00011662361671427313
+    },
+    {
+        "start_time": "2026-05-03 10:00:00",
+        "end_time": "2026-05-03 10:15:00",
+        "open_price": 2315.31,
+        "close_price": 2312.64,
+        "volatility_index": 0.0001641376510175263
+    },
+    {
+        "start_time": "2026-05-03 10:15:00",
+        "end_time": "2026-05-03 10:30:00",
+        "open_price": 2312.64,
+        "close_price": 2310.14,
+        "volatility_index": 2.1625923426915605e-05
+    },
+    {
+        "start_time": "2026-05-03 10:30:00",
+        "end_time": "2026-05-03 10:45:00",
+        "open_price": 2310.14,
+        "close_price": 2313.18,
+        "volatility_index": 0.0
+    },
+    {
+        "start_time": "2026-05-03 10:45:00",
+        "end_time": "2026-05-03 11:00:00",
+        "open_price": 2313.18,
+        "close_price": 2310.26,
+        "volatility_index": 0.0005055742805287755
+    },
+    {
+        "start_time": "2026-05-03 11:00:00",
+        "end_time": "2026-05-03 11:15:00",
+        "open_price": 2310.26,
+        "close_price": 2313.31,
+        "volatility_index": 0.00012982629242086485
+    },
+    {
+        "start_time": "2026-05-03 11:15:00",
+        "end_time": "2026-05-03 11:30:00",
+        "open_price": 2313.31,
+        "close_price": 2312.24,
+        "volatility_index": 6.051044885779788e-05
+    },
+    {
+        "start_time": "2026-05-03 11:30:00",
+        "end_time": "2026-05-03 11:45:00",
+        "open_price": 2312.24,
+        "close_price": 2320.39,
+        "volatility_index": 0.0
+    },
+    {
+        "start_time": "2026-05-03 11:45:00",
+        "end_time": "2026-05-03 12:00:00",
+        "open_price": 2320.39,
+        "close_price": 2318.68,
+        "volatility_index": 0.0009617126247423169
+    },
+    {
+        "start_time": "2026-05-03 12:00:00",
+        "end_time": "2026-05-03 12:15:00",
+        "open_price": 2318.68,
+        "close_price": 2328.22,
+        "volatility_index": 2.1560738757253617e-05
+    },
+    {
+        "start_time": "2026-05-03 12:15:00",
+        "end_time": "2026-05-03 12:30:00",
+        "open_price": 2328.22,
+        "close_price": 2325.53,
+        "volatility_index": 0.0009413322215010567
+    },
+    {
+        "start_time": "2026-05-03 12:30:00",
+        "end_time": "2026-05-03 12:45:00",
+        "open_price": 2325.53,
+        "close_price": 2324.37,
+        "volatility_index": 3.00984649781455e-05
+    },
+    {
+        "start_time": "2026-05-03 12:45:00",
+        "end_time": "2026-05-03 13:00:00",
+        "open_price": 2324.37,
+        "close_price": 2324.52,
+        "volatility_index": 0.00022369439903635602
+    },
+    {
+        "start_time": "2026-05-03 13:00:00",
+        "end_time": "2026-05-03 13:15:00",
+        "open_price": 2324.52,
+        "close_price": 2326.17,
+        "volatility_index": 0.0005726538415169458
+    },
+    {
+        "start_time": "2026-05-03 13:15:00",
+        "end_time": "2026-05-03 13:30:00",
+        "open_price": 2326.17,
+        "close_price": 2323.92,
+        "volatility_index": 0.0
+    },
+    {
+        "start_time": "2026-05-03 13:30:00",
+        "end_time": "2026-05-03 13:45:00",
+        "open_price": 2323.92,
+        "close_price": 2321.42,
+        "volatility_index": 0.0002797527846162273
+    },
+    {
+        "start_time": "2026-05-03 13:45:00",
+        "end_time": "2026-05-03 14:00:00",
+        "open_price": 2321.42,
+        "close_price": 2320.95,
+        "volatility_index": 0.00017241602262108024
+    },
+    {
+        "start_time": "2026-05-03 14:00:00",
+        "end_time": "2026-05-03 14:15:00",
+        "open_price": 2320.95,
+        "close_price": 2324.7,
+        "volatility_index": 6.457362038447823e-05
+    },
+    {
+        "start_time": "2026-05-03 14:15:00",
+        "end_time": "2026-05-03 14:30:00",
+        "open_price": 2324.7,
+        "close_price": 2323.53,
+        "volatility_index": 0.00015056418551240291
+    },
+    {
+        "start_time": "2026-05-03 14:30:00",
+        "end_time": "2026-05-03 14:45:00",
+        "open_price": 2323.53,
+        "close_price": 2325.03,
+        "volatility_index": 0.00010759398334447834
+    },
+    {
+        "start_time": "2026-05-03 14:45:00",
+        "end_time": "2026-05-03 15:00:00",
+        "open_price": 2325.03,
+        "close_price": 2327.15,
+        "volatility_index": 6.0221788243053354e-05
+    },
+    {
+        "start_time": "2026-05-03 15:00:00",
+        "end_time": "2026-05-03 15:15:00",
+        "open_price": 2327.15,
+        "close_price": 2327.32,
+        "volatility_index": 1.718951439610983e-05
+    },
+    {
+        "start_time": "2026-05-03 15:15:00",
+        "end_time": "2026-05-03 15:30:00",
+        "open_price": 2327.32,
+        "close_price": 2330.39,
+        "volatility_index": 0.00043835145472526094
+    },
+    {
+        "start_time": "2026-05-03 15:30:00",
+        "end_time": "2026-05-03 15:45:00",
+        "open_price": 2330.39,
+        "close_price": 2326.22,
+        "volatility_index": 0.0005495897398464233
+    },
+    {
+        "start_time": "2026-05-03 15:45:00",
+        "end_time": "2026-05-03 16:00:00",
+        "open_price": 2326.22,
+        "close_price": 2327.19,
+        "volatility_index": 6.446621970068733e-05
+    },
+    {
+        "start_time": "2026-05-03 16:00:00",
+        "end_time": "2026-05-03 16:15:00",
+        "open_price": 2327.19,
+        "close_price": 2324.37,
+        "volatility_index": 1.7186412422320885e-05
+    },
+    {
+        "start_time": "2026-05-03 16:15:00",
+        "end_time": "2026-05-03 16:30:00",
+        "open_price": 2324.37,
+        "close_price": 2326.84,
+        "volatility_index": 4.3024446490402823e-05
+    },
+    {
+        "start_time": "2026-05-03 16:30:00",
+        "end_time": "2026-05-03 16:45:00",
+        "open_price": 2326.84,
+        "close_price": 2329.25,
+        "volatility_index": 2.1489294033560924e-05
+    },
+    {
+        "start_time": "2026-05-03 16:45:00",
+        "end_time": "2026-05-03 17:00:00",
+        "open_price": 2329.25,
+        "close_price": 2327.2,
+        "volatility_index": 0.00015888625032745018
+    },
+    {
+        "start_time": "2026-05-03 17:00:00",
+        "end_time": "2026-05-03 17:15:00",
+        "open_price": 2327.2,
+        "close_price": 2327.13,
+        "volatility_index": 0.00029207990962720753
+    },
+    {
+        "start_time": "2026-05-03 17:15:00",
+        "end_time": "2026-05-03 17:30:00",
+        "open_price": 2327.13,
+        "close_price": 2331.41,
+        "volatility_index": 3.867358207609861e-05
+    },
+    {
+        "start_time": "2026-05-03 17:30:00",
+        "end_time": "2026-05-03 17:45:00",
+        "open_price": 2331.41,
+        "close_price": 2332.19,
+        "volatility_index": 0.0007115668186963298
+    },
+    {
+        "start_time": "2026-05-03 17:45:00",
+        "end_time": "2026-05-03 18:00:00",
+        "open_price": 2332.19,
+        "close_price": 2330.76,
+        "volatility_index": 0.000312994413264156
+    },
+    {
+        "start_time": "2026-05-03 18:00:00",
+        "end_time": "2026-05-03 18:15:00",
+        "open_price": 2330.76,
+        "close_price": 2328.43,
+        "volatility_index": 4.291495543373713e-06
+    },
+    {
+        "start_time": "2026-05-03 18:15:00",
+        "end_time": "2026-05-03 18:30:00",
+        "open_price": 2328.43,
+        "close_price": 2330.83,
+        "volatility_index": 4.294518047709417e-05
+    },
+    {
+        "start_time": "2026-05-03 18:30:00",
+        "end_time": "2026-05-03 18:45:00",
+        "open_price": 2330.83,
+        "close_price": 2329.61,
+        "volatility_index": 0.00022734389410072886
+    },
+    {
+        "start_time": "2026-05-03 18:45:00",
+        "end_time": "2026-05-03 19:00:00",
+        "open_price": 2329.61,
+        "close_price": 2329.87,
+        "volatility_index": 0.00021899314680262627
+    },
+    {
+        "start_time": "2026-05-03 19:00:00",
+        "end_time": "2026-05-03 19:15:00",
+        "open_price": 2329.87,
+        "close_price": 2328.81,
+        "volatility_index": 5.579949952150276e-05
+    },
+    {
+        "start_time": "2026-05-03 19:15:00",
+        "end_time": "2026-05-03 19:30:00",
+        "open_price": 2328.81,
+        "close_price": 2327.64,
+        "volatility_index": 1.2882724266694012e-05
+    },
+    {
+        "start_time": "2026-05-03 19:30:00",
+        "end_time": "2026-05-03 19:45:00",
+        "open_price": 2327.64,
+        "close_price": 2333.62,
+        "volatility_index": 6.873944742080695e-05
+    },
+    {
+        "start_time": "2026-05-03 19:45:00",
+        "end_time": "2026-05-03 20:00:00",
+        "open_price": 2333.62,
+        "close_price": 2334.29,
+        "volatility_index": 0.00045432141096801715
+    },
+    {
+        "start_time": "2026-05-03 20:00:00",
+        "end_time": "2026-05-03 20:15:00",
+        "open_price": 2334.29,
+        "close_price": 2332.21,
+        "volatility_index": 8.56765880152821e-06
+    },
+    {
+        "start_time": "2026-05-03 20:15:00",
+        "end_time": "2026-05-03 20:30:00",
+        "open_price": 2332.21,
+        "close_price": 2334.24,
+        "volatility_index": 4.286988133483938e-06
+    },
+    {
+        "start_time": "2026-05-03 20:30:00",
+        "end_time": "2026-05-03 20:45:00",
+        "open_price": 2334.24,
+        "close_price": 2334.98,
+        "volatility_index": 0.0005055893329218852
+    },
+    {
+        "start_time": "2026-05-03 20:45:00",
+        "end_time": "2026-05-03 21:00:00",
+        "open_price": 2334.98,
+        "close_price": 2328.38,
+        "volatility_index": 4.710355931614174e-05
+    },
+    {
+        "start_time": "2026-05-03 21:00:00",
+        "end_time": "2026-05-03 21:15:00",
+        "open_price": 2328.38,
+        "close_price": 2331.4,
+        "volatility_index": 6.873678964836039e-05
+    },
+    {
+        "start_time": "2026-05-03 21:15:00",
+        "end_time": "2026-05-03 21:30:00",
+        "open_price": 2331.4,
+        "close_price": 2328.72,
+        "volatility_index": 9.869296190445631e-05
+    },
+    {
+        "start_time": "2026-05-03 21:30:00",
+        "end_time": "2026-05-03 21:45:00",
+        "open_price": 2328.72,
+        "close_price": 2318.58,
+        "volatility_index": 6.868927974990058e-05
+    },
+    {
+        "start_time": "2026-05-03 21:45:00",
+        "end_time": "2026-05-03 22:00:00",
+        "open_price": 2318.58,
+        "close_price": 2322.89,
+        "volatility_index": 0.0012432085966370687
+    },
+    {
+        "start_time": "2026-05-03 22:00:00",
+        "end_time": "2026-05-03 22:15:00",
+        "open_price": 2322.89,
+        "close_price": 2346.98,
+        "volatility_index": 0.0005471048675100842
+    },
+    {
+        "start_time": "2026-05-03 22:15:00",
+        "end_time": "2026-05-03 22:30:00",
+        "open_price": 2346.98,
+        "close_price": 2337.59,
+        "volatility_index": 0.0005987691018036756
+    },
+    {
+        "start_time": "2026-05-03 22:30:00",
+        "end_time": "2026-05-03 22:45:00",
+        "open_price": 2337.59,
+        "close_price": 2345.56,
+        "volatility_index": 0.0011882169906479723
+    },
+    {
+        "start_time": "2026-05-03 22:45:00",
+        "end_time": "2026-05-03 23:00:00",
+        "open_price": 2345.56,
+        "close_price": 2342.87,
+        "volatility_index": 0.00029002443882419904
+    },
+    {
+        "start_time": "2026-05-03 23:00:00",
+        "end_time": "2026-05-03 23:15:00",
+        "open_price": 2342.87,
+        "close_price": 2337.67,
+        "volatility_index": 0.00012804698470691989
+    },
+    {
+        "start_time": "2026-05-03 23:15:00",
+        "end_time": "2026-05-03 23:30:00",
+        "open_price": 2337.67,
+        "close_price": 2325.45,
+        "volatility_index": 0.00016690275560726775
+    },
+    {
+        "start_time": "2026-05-03 23:30:00",
+        "end_time": "2026-05-03 23:45:00",
+        "open_price": 2325.45,
+        "close_price": 2323.35,
+        "volatility_index": 0.0005335536393522577
+    },
+    {
+        "start_time": "2026-05-03 23:45:00",
+        "end_time": "2026-05-04 00:00:00",
+        "open_price": 2323.35,
+        "close_price": 2321.75,
+        "volatility_index": 0.0003957533940155411
+    },
+    {
+        "start_time": "2026-05-04 00:00:00",
+        "end_time": "2026-05-04 00:15:00",
+        "open_price": 2321.75,
+        "close_price": 2317.0,
+        "volatility_index": 0.0002628381347971054
+    },
+    {
+        "start_time": "2026-05-04 00:15:00",
+        "end_time": "2026-05-04 00:30:00",
+        "open_price": 2317.0,
+        "close_price": 2311.82,
+        "volatility_index": 0.00026337036349433074
+    },
+    {
+        "start_time": "2026-05-04 00:30:00",
+        "end_time": "2026-05-04 00:45:00",
+        "open_price": 2311.82,
+        "close_price": 2311.43,
+        "volatility_index": 0.0009171057526755622
+    },
+    {
+        "start_time": "2026-05-04 00:45:00",
+        "end_time": "2026-05-04 01:00:00",
+        "open_price": 2311.43,
+        "close_price": 2318.07,
+        "volatility_index": 8.224040167936764e-05
+    },
+    {
+        "start_time": "2026-05-04 01:00:00",
+        "end_time": "2026-05-04 01:15:00",
+        "open_price": 2318.07,
+        "close_price": 2315.86,
+        "volatility_index": 0.00040552725013709434
+    },
+    {
+        "start_time": "2026-05-04 01:15:00",
+        "end_time": "2026-05-04 01:30:00",
+        "open_price": 2315.86,
+        "close_price": 2318.98,
+        "volatility_index": 0.0008946592731218228
+    },
+    {
+        "start_time": "2026-05-04 01:30:00",
+        "end_time": "2026-05-04 01:45:00",
+        "open_price": 2318.98,
+        "close_price": 2325.73,
+        "volatility_index": 0.0004961601518681524
+    },
+    {
+        "start_time": "2026-05-04 01:45:00",
+        "end_time": "2026-05-04 02:00:00",
+        "open_price": 2325.73,
+        "close_price": 2350.66,
+        "volatility_index": 0.0005028105822288964
+    },
+    {
+        "start_time": "2026-05-04 02:00:00",
+        "end_time": "2026-05-04 02:15:00",
+        "open_price": 2350.66,
+        "close_price": 2359.24,
+        "volatility_index": 0.0004520506467309282
+    },
+    {
+        "start_time": "2026-05-04 02:15:00",
+        "end_time": "2026-05-04 02:30:00",
+        "open_price": 2359.24,
+        "close_price": 2363.09,
+        "volatility_index": 0.00012712456936536665
+    },
+    {
+        "start_time": "2026-05-04 02:30:00",
+        "end_time": "2026-05-04 02:45:00",
+        "open_price": 2363.09,
+        "close_price": 2379.6,
+        "volatility_index": 0.00023705509837779193
+    },
+    {
+        "start_time": "2026-05-04 02:45:00",
+        "end_time": "2026-05-04 03:00:00",
+        "open_price": 2379.6,
+        "close_price": 2373.99,
+        "volatility_index": 0.0013105939679072254
+    },
+    {
+        "start_time": "2026-05-04 03:00:00",
+        "end_time": "2026-05-04 03:15:00",
+        "open_price": 2373.99,
+        "close_price": 2383.76,
+        "volatility_index": 0.0010084245467339992
+    },
+    {
+        "start_time": "2026-05-04 03:15:00",
+        "end_time": "2026-05-04 03:30:00",
+        "open_price": 2383.76,
+        "close_price": 2378.81,
+        "volatility_index": 0.0011659557691742206
+    },
+    {
+        "start_time": "2026-05-04 03:30:00",
+        "end_time": "2026-05-04 03:45:00",
+        "open_price": 2378.81,
+        "close_price": 2378.02,
+        "volatility_index": 0.0010333702994254068
+    },
+    {
+        "start_time": "2026-05-04 03:45:00",
+        "end_time": "2026-05-04 04:00:00",
+        "open_price": 2378.02,
+        "close_price": 2383.94,
+        "volatility_index": 0.0004210402219724241
+    },
+    {
+        "start_time": "2026-05-04 04:00:00",
+        "end_time": "2026-05-04 04:15:00",
+        "open_price": 2383.94,
+        "close_price": 2384.68,
+        "volatility_index": 0.0003945584513160849
+    },
+    {
+        "start_time": "2026-05-04 04:15:00",
+        "end_time": "2026-05-04 04:30:00",
+        "open_price": 2384.68,
+        "close_price": 2388.99,
+        "volatility_index": 8.382897213099483e-05
+    },
+    {
+        "start_time": "2026-05-04 04:30:00",
+        "end_time": "2026-05-04 04:45:00",
+        "open_price": 2388.99,
+        "close_price": 2391.07,
+        "volatility_index": 0.0005109434025480919
+    },
+    {
+        "start_time": "2026-05-04 04:45:00",
+        "end_time": "2026-05-04 05:00:00",
+        "open_price": 2391.07,
+        "close_price": 2389.18,
+        "volatility_index": 0.0003431306909478238
+    },
+    {
+        "start_time": "2026-05-04 05:00:00",
+        "end_time": "2026-05-04 05:15:00",
+        "open_price": 2389.18,
+        "close_price": 2383.1,
+        "volatility_index": 0.00033909657972963636
+    },
+    {
+        "start_time": "2026-05-04 05:15:00",
+        "end_time": "2026-05-04 05:30:00",
+        "open_price": 2383.1,
+        "close_price": 2376.57,
+        "volatility_index": 0.0006541209620609667
+    },
+    {
+        "start_time": "2026-05-04 05:30:00",
+        "end_time": "2026-05-04 05:45:00",
+        "open_price": 2376.57,
+        "close_price": 2379.05,
+        "volatility_index": 0.00015139408721986936
+    },
+    {
+        "start_time": "2026-05-04 05:45:00",
+        "end_time": "2026-05-04 06:00:00",
+        "open_price": 2379.05,
+        "close_price": 2375.07,
+        "volatility_index": 0.0005932620577357994
+    },
+    {
+        "start_time": "2026-05-04 06:00:00",
+        "end_time": "2026-05-04 06:15:00",
+        "open_price": 2375.07,
+        "close_price": 2370.56,
+        "volatility_index": 0.00022309401939646367
+    },
+    {
+        "start_time": "2026-05-04 06:15:00",
+        "end_time": "2026-05-04 06:30:00",
+        "open_price": 2370.56,
+        "close_price": 2360.81,
+        "volatility_index": 0.0005356593038117197
+    },
+    {
+        "start_time": "2026-05-04 06:30:00",
+        "end_time": "2026-05-04 06:45:00",
+        "open_price": 2360.81,
+        "close_price": 2362.53,
+        "volatility_index": 0.00047499289631169894
+    },
+    {
+        "start_time": "2026-05-04 06:45:00",
+        "end_time": "2026-05-04 07:00:00",
+        "open_price": 2362.53,
+        "close_price": 2367.11,
+        "volatility_index": 0.00011002124256287438
+    },
+    {
+        "start_time": "2026-05-04 07:00:00",
+        "end_time": "2026-05-04 07:15:00",
+        "open_price": 2367.11,
+        "close_price": 2370.86,
+        "volatility_index": 0.0002490796717212751
+    },
+    {
+        "start_time": "2026-05-04 07:15:00",
+        "end_time": "2026-05-04 07:30:00",
+        "open_price": 2370.86,
+        "close_price": 2368.01,
+        "volatility_index": 0.0002448176741476349
+    },
+    {
+        "start_time": "2026-05-04 07:30:00",
+        "end_time": "2026-05-04 07:45:00",
+        "open_price": 2368.01,
+        "close_price": 2366.66,
+        "volatility_index": 0.0008737974731632958
+    },
+    {
+        "start_time": "2026-05-04 07:45:00",
+        "end_time": "2026-05-04 08:00:00",
+        "open_price": 2366.66,
+        "close_price": 2361.72,
+        "volatility_index": 0.0003724851958297748
+    },
+    {
+        "start_time": "2026-05-04 08:00:00",
+        "end_time": "2026-05-04 08:15:00",
+        "open_price": 2361.72,
+        "close_price": 2362.53,
+        "volatility_index": 0.0003132129297684916
+    },
+    {
+        "start_time": "2026-05-04 08:15:00",
+        "end_time": "2026-05-04 08:30:00",
+        "open_price": 2362.53,
+        "close_price": 2359.19,
+        "volatility_index": 8.468332670208412e-06
+    },
+    {
+        "start_time": "2026-05-04 08:30:00",
+        "end_time": "2026-05-04 08:45:00",
+        "open_price": 2359.19,
+        "close_price": 2359.32,
+        "volatility_index": 0.0002374008003798167
+    },
+    {
+        "start_time": "2026-05-04 08:45:00",
+        "end_time": "2026-05-04 09:00:00",
+        "open_price": 2359.32,
+        "close_price": 2358.68,
+        "volatility_index": 0.0005423430065293333
+    },
+    {
+        "start_time": "2026-05-04 09:00:00",
+        "end_time": "2026-05-04 09:15:00",
+        "open_price": 2358.68,
+        "close_price": 2359.53,
+        "volatility_index": 0.0009357666087987937
+    },
+    {
+        "start_time": "2026-05-04 09:15:00",
+        "end_time": "2026-05-04 09:30:00",
+        "open_price": 2359.53,
+        "close_price": 2361.17,
+        "volatility_index": 0.0001271111035784367
+    },
+    {
+        "start_time": "2026-05-04 09:30:00",
+        "end_time": "2026-05-04 09:45:00",
+        "open_price": 2361.17,
+        "close_price": 2368.49,
+        "volatility_index": 0.00018625678884831576
+    },
+    {
+        "start_time": "2026-05-04 09:45:00",
+        "end_time": "2026-05-04 10:00:00",
+        "open_price": 2368.49,
+        "close_price": 2367.19,
+        "volatility_index": 2.111147704320082e-05
+    },
+    {
+        "start_time": "2026-05-04 10:00:00",
+        "end_time": "2026-05-04 10:15:00",
+        "open_price": 2367.19,
+        "close_price": 2327.63,
+        "volatility_index": 0.00010562695937998967
+    },
+    {
+        "start_time": "2026-05-04 10:15:00",
+        "end_time": "2026-05-04 10:30:00",
+        "open_price": 2327.63,
+        "close_price": 2322.69,
+        "volatility_index": 0.0003050365399405175
+    },
+    {
+        "start_time": "2026-05-04 10:30:00",
+        "end_time": "2026-05-04 10:45:00",
+        "open_price": 2322.69,
+        "close_price": 2340.0,
+        "volatility_index": 8.616047388243508e-05
+    },
+    {
+        "start_time": "2026-05-04 10:45:00",
+        "end_time": "2026-05-04 11:00:00",
+        "open_price": 2340.0,
+        "close_price": 2336.83,
+        "volatility_index": 0.00037606676894519353
+    },
+    {
+        "start_time": "2026-05-04 11:00:00",
+        "end_time": "2026-05-04 11:15:00",
+        "open_price": 2336.83,
+        "close_price": 2340.18,
+        "volatility_index": 0.0003338026541590544
+    },
+    {
+        "start_time": "2026-05-04 11:15:00",
+        "end_time": "2026-05-04 11:30:00",
+        "open_price": 2340.18,
+        "close_price": 2335.87,
+        "volatility_index": 0.000401946447049939
+    },
+    {
+        "start_time": "2026-05-04 11:30:00",
+        "end_time": "2026-05-04 11:45:00",
+        "open_price": 2335.87,
+        "close_price": 2332.73,
+        "volatility_index": 0.0001498383885951693
+    },
+    {
+        "start_time": "2026-05-04 11:45:00",
+        "end_time": "2026-05-04 12:00:00",
+        "open_price": 2332.73,
+        "close_price": 2335.96,
+        "volatility_index": 0.0004027127415741072
+    },
+    {
+        "start_time": "2026-05-04 12:00:00",
+        "end_time": "2026-05-04 12:15:00",
+        "open_price": 2335.96,
+        "close_price": 2336.53,
+        "volatility_index": 1.2836970475049725e-05
+    },
+    {
+        "start_time": "2026-05-04 12:15:00",
+        "end_time": "2026-05-04 12:30:00",
+        "open_price": 2336.53,
+        "close_price": 2339.49,
+        "volatility_index": 5.992304169355478e-05
+    },
+    {
+        "start_time": "2026-05-04 12:30:00",
+        "end_time": "2026-05-04 12:45:00",
+        "open_price": 2339.49,
+        "close_price": 2340.11,
+        "volatility_index": 7.264243258142677e-05
+    },
+    {
+        "start_time": "2026-05-04 12:45:00",
+        "end_time": "2026-05-04 13:00:00",
+        "open_price": 2340.11,
+        "close_price": 2333.82,
+        "volatility_index": 0.00032493629538410396
+    },
+    {
+        "start_time": "2026-05-04 13:00:00",
+        "end_time": "2026-05-04 13:15:00",
+        "open_price": 2333.82,
+        "close_price": 2335.87,
+        "volatility_index": 0.00010260005642992454
+    },
+    {
+        "start_time": "2026-05-04 13:15:00",
+        "end_time": "2026-05-04 13:30:00",
+        "open_price": 2335.87,
+        "close_price": 2337.48,
+        "volatility_index": 0.0004367821998407795
+    },
+    {
+        "start_time": "2026-05-04 13:30:00",
+        "end_time": "2026-05-04 13:45:00",
+        "open_price": 2337.48,
+        "close_price": 2335.1,
+        "volatility_index": 0.00045338477397061094
+    },
+    {
+        "start_time": "2026-05-04 13:45:00",
+        "end_time": "2026-05-04 14:00:00",
+        "open_price": 2335.1,
+        "close_price": 2335.19,
+        "volatility_index": 0.00020543635966752127
+    },
+    {
+        "start_time": "2026-05-04 14:00:00",
+        "end_time": "2026-05-04 14:15:00",
+        "open_price": 2335.19,
+        "close_price": 2339.49,
+        "volatility_index": 0.00016271093545938697
+    },
+    {
+        "start_time": "2026-05-04 14:15:00",
+        "end_time": "2026-05-04 14:30:00",
+        "open_price": 2339.49,
+        "close_price": 2344.51,
+        "volatility_index": 0.00023083335114448822
+    },
+    {
+        "start_time": "2026-05-04 14:30:00",
+        "end_time": "2026-05-04 14:45:00",
+        "open_price": 2344.51,
+        "close_price": 2351.48,
+        "volatility_index": 0.0002767535530896481
+    },
+    {
+        "start_time": "2026-05-04 14:45:00",
+        "end_time": "2026-05-04 15:00:00",
+        "open_price": 2351.48,
+        "close_price": 2370.45,
+        "volatility_index": 0.0003146606342538938
+    },
+    {
+        "start_time": "2026-05-04 15:00:00",
+        "end_time": "2026-05-04 15:15:00",
+        "open_price": 2370.45,
+        "close_price": 2365.47,
+        "volatility_index": 0.00015597467308570145
+    },
+    {
+        "start_time": "2026-05-04 15:15:00",
+        "end_time": "2026-05-04 15:30:00",
+        "open_price": 2365.47,
+        "close_price": 2347.09,
+        "volatility_index": 0.0013405392604619593
+    },
+    {
+        "start_time": "2026-05-04 15:30:00",
+        "end_time": "2026-05-04 15:45:00",
+        "open_price": 2347.09,
+        "close_price": 2352.46,
+        "volatility_index": 0.0004341848180041685
+    },
+    {
+        "start_time": "2026-05-04 15:45:00",
+        "end_time": "2026-05-04 16:00:00",
+        "open_price": 2352.46,
+        "close_price": 2348.86,
+        "volatility_index": 4.2562428440584554e-06
+    },
+    {
+        "start_time": "2026-05-04 16:00:00",
+        "end_time": "2026-05-04 16:15:00",
+        "open_price": 2348.86,
+        "close_price": 2339.4,
+        "volatility_index": 0.0011378697543991123
+    },
+    {
+        "start_time": "2026-05-04 16:15:00",
+        "end_time": "2026-05-04 16:30:00",
+        "open_price": 2339.4,
+        "close_price": 2356.69,
+        "volatility_index": 0.00040159784675197763
+    },
+    {
+        "start_time": "2026-05-04 16:30:00",
+        "end_time": "2026-05-04 16:45:00",
+        "open_price": 2356.69,
+        "close_price": 2358.14,
+        "volatility_index": 0.0010453317015961527
+    },
+    {
+        "start_time": "2026-05-04 16:45:00",
+        "end_time": "2026-05-04 17:00:00",
+        "open_price": 2358.14,
+        "close_price": 2353.91,
+        "volatility_index": 0.0003097039145727454
+    },
+    {
+        "start_time": "2026-05-04 17:00:00",
+        "end_time": "2026-05-04 17:15:00",
+        "open_price": 2353.91,
+        "close_price": 2362.39,
+        "volatility_index": 0.0002721736467865554
+    },
+    {
+        "start_time": "2026-05-04 17:15:00",
+        "end_time": "2026-05-04 17:30:00",
+        "open_price": 2362.39,
+        "close_price": 2365.84,
+        "volatility_index": 0.0007495934408456861
+    },
+    {
+        "start_time": "2026-05-04 17:30:00",
+        "end_time": "2026-05-04 17:45:00",
+        "open_price": 2365.84,
+        "close_price": 2366.21,
+        "volatility_index": 0.00016480103444338479
+    },
+    {
+        "start_time": "2026-05-04 17:45:00",
+        "end_time": "2026-05-04 18:00:00",
+        "open_price": 2366.21,
+        "close_price": 2369.11,
+        "volatility_index": 0.00028727377190485015
+    },
+    {
+        "start_time": "2026-05-04 18:00:00",
+        "end_time": "2026-05-04 18:15:00",
+        "open_price": 2369.11,
+        "close_price": 2370.72,
+        "volatility_index": 0.0004297903718529783
+    },
+    {
+        "start_time": "2026-05-04 18:15:00",
+        "end_time": "2026-05-04 18:30:00",
+        "open_price": 2370.72,
+        "close_price": 2362.58,
+        "volatility_index": 0.0007459321412466302
+    },
+    {
+        "start_time": "2026-05-04 18:30:00",
+        "end_time": "2026-05-04 18:45:00",
+        "open_price": 2362.58,
+        "close_price": 2361.58,
+        "volatility_index": 0.00116172579879259
+    },
+    {
+        "start_time": "2026-05-04 18:45:00",
+        "end_time": "2026-05-04 19:00:00",
+        "open_price": 2361.58,
+        "close_price": 2360.24,
+        "volatility_index": 0.0009307835505161233
+    },
+    {
+        "start_time": "2026-05-04 19:00:00",
+        "end_time": "2026-05-04 19:15:00",
+        "open_price": 2360.24,
+        "close_price": 2361.29,
+        "volatility_index": 8.47522268654366e-06
+    },
+    {
+        "start_time": "2026-05-04 19:15:00",
+        "end_time": "2026-05-04 19:30:00",
+        "open_price": 2361.29,
+        "close_price": 2355.7,
+        "volatility_index": 0.0003387978604916242
+    },
+    {
+        "start_time": "2026-05-04 19:30:00",
+        "end_time": "2026-05-04 19:45:00",
+        "open_price": 2355.7,
+        "close_price": 2354.48,
+        "volatility_index": 0.0005009828604425337
+    },
+    {
+        "start_time": "2026-05-04 19:45:00",
+        "end_time": "2026-05-04 20:00:00",
+        "open_price": 2354.48,
+        "close_price": 2355.14,
+        "volatility_index": 0.00021241253913695246
+    },
+    {
+        "start_time": "2026-05-04 20:00:00",
+        "end_time": "2026-05-04 20:15:00",
+        "open_price": 2355.14,
+        "close_price": 2355.52,
+        "volatility_index": 0.00036069218952883286
+    },
+    {
+        "start_time": "2026-05-04 20:15:00",
+        "end_time": "2026-05-04 20:30:00",
+        "open_price": 2355.52,
+        "close_price": 2351.22,
+        "volatility_index": 0.00016989177893689256
+    },
+    {
+        "start_time": "2026-05-04 20:30:00",
+        "end_time": "2026-05-04 20:45:00",
+        "open_price": 2351.22,
+        "close_price": 2347.75,
+        "volatility_index": 0.00018285811486040693
+    },
+    {
+        "start_time": "2026-05-04 20:45:00",
+        "end_time": "2026-05-04 21:00:00",
+        "open_price": 2347.75,
+        "close_price": 2348.4,
+        "volatility_index": 0.0001363390411104337
+    },
+    {
+        "start_time": "2026-05-04 21:00:00",
+        "end_time": "2026-05-04 21:15:00",
+        "open_price": 2348.4,
+        "close_price": 2355.91,
+        "volatility_index": 8.940887957886723e-05
+    },
+    {
+        "start_time": "2026-05-04 21:15:00",
+        "end_time": "2026-05-04 21:30:00",
+        "open_price": 2355.91,
+        "close_price": 2357.71,
+        "volatility_index": 5.944041098815411e-05
+    },
+    {
+        "start_time": "2026-05-04 21:30:00",
+        "end_time": "2026-05-04 21:45:00",
+        "open_price": 2357.71,
+        "close_price": 2359.76,
+        "volatility_index": 6.78388657342488e-05
+    },
+    {
+        "start_time": "2026-05-04 21:45:00",
+        "end_time": "2026-05-04 22:00:00",
+        "open_price": 2359.76,
+        "close_price": 2359.56,
+        "volatility_index": 8.470269354576843e-06
+    },
+    {
+        "start_time": "2026-05-04 22:00:00",
+        "end_time": "2026-05-04 22:15:00",
+        "open_price": 2359.56,
+        "close_price": 2362.78,
+        "volatility_index": 1.2711864406877993e-05
+    },
+    {
+        "start_time": "2026-05-04 22:15:00",
+        "end_time": "2026-05-04 22:30:00",
+        "open_price": 2362.78,
+        "close_price": 2358.66,
+        "volatility_index": 0.00047827448723047894
+    },
+    {
+        "start_time": "2026-05-04 22:30:00",
+        "end_time": "2026-05-04 22:45:00",
+        "open_price": 2358.66,
+        "close_price": 2353.88,
+        "volatility_index": 0.0003728718761387695
+    },
+    {
+        "start_time": "2026-05-04 22:45:00",
+        "end_time": "2026-05-04 23:00:00",
+        "open_price": 2353.88,
+        "close_price": 2353.16,
+        "volatility_index": 0.00021228988608523736
+    },
+    {
+        "start_time": "2026-05-04 23:00:00",
+        "end_time": "2026-05-04 23:15:00",
+        "open_price": 2353.16,
+        "close_price": 2349.67,
+        "volatility_index": 0.00018697069234407948
+    },
+    {
+        "start_time": "2026-05-04 23:15:00",
+        "end_time": "2026-05-04 23:30:00",
+        "open_price": 2349.67,
+        "close_price": 2351.53,
+        "volatility_index": 0.0001106698505530801
+    },
+    {
+        "start_time": "2026-05-04 23:30:00",
+        "end_time": "2026-05-04 23:45:00",
+        "open_price": 2351.53,
+        "close_price": 2343.8,
+        "volatility_index": 0.0003360229346285326
+    },
+    {
+        "start_time": "2026-05-04 23:45:00",
+        "end_time": "2026-05-05 00:00:00",
+        "open_price": 2343.8,
+        "close_price": 2345.94,
+        "volatility_index": 2.5597706445501522e-05
+    },
+    {
+        "start_time": "2026-05-05 00:00:00",
+        "end_time": "2026-05-05 00:15:00",
+        "open_price": 2345.94,
+        "close_price": 2349.89,
+        "volatility_index": 0.0001150919670069861
+    },
+    {
+        "start_time": "2026-05-05 00:15:00",
+        "end_time": "2026-05-05 00:30:00",
+        "open_price": 2349.89,
+        "close_price": 2346.99,
+        "volatility_index": 0.0002852678324327673
+    },
+    {
+        "start_time": "2026-05-05 00:30:00",
+        "end_time": "2026-05-05 00:45:00",
+        "open_price": 2346.99,
+        "close_price": 2353.88,
+        "volatility_index": 0.0004727910859713136
+    },
+    {
+        "start_time": "2026-05-05 00:45:00",
+        "end_time": "2026-05-05 01:00:00",
+        "open_price": 2353.88,
+        "close_price": 2357.49,
+        "volatility_index": 0.00018710187697212888
+    },
+    {
+        "start_time": "2026-05-05 01:00:00",
+        "end_time": "2026-05-05 01:15:00",
+        "open_price": 2357.49,
+        "close_price": 2358.35,
+        "volatility_index": 9.75829136561357e-05
+    },
+    {
+        "start_time": "2026-05-05 01:15:00",
+        "end_time": "2026-05-05 01:30:00",
+        "open_price": 2358.35,
+        "close_price": 2359.97,
+        "volatility_index": 0.00011867725719916233
+    },
+    {
+        "start_time": "2026-05-05 01:30:00",
+        "end_time": "2026-05-05 01:45:00",
+        "open_price": 2359.97,
+        "close_price": 2360.64,
+        "volatility_index": 0.0003136563428518535
+    },
+    {
+        "start_time": "2026-05-05 01:45:00",
+        "end_time": "2026-05-05 02:00:00",
+        "open_price": 2360.64,
+        "close_price": 2360.65,
+        "volatility_index": 0.0005041283451456824
+    },
+    {
+        "start_time": "2026-05-05 02:00:00",
+        "end_time": "2026-05-05 02:15:00",
+        "open_price": 2360.65,
+        "close_price": 2368.32,
+        "volatility_index": 3.8133007931540064e-05
+    },
+    {
+        "start_time": "2026-05-05 02:15:00",
+        "end_time": "2026-05-05 02:30:00",
+        "open_price": 2368.32,
+        "close_price": 2366.17,
+        "volatility_index": 0.0003464256895773232
+    },
+    {
+        "start_time": "2026-05-05 02:30:00",
+        "end_time": "2026-05-05 02:45:00",
+        "open_price": 2366.17,
+        "close_price": 2373.17,
+        "volatility_index": 0.0007599201239515407
+    },
+    {
+        "start_time": "2026-05-05 02:45:00",
+        "end_time": "2026-05-05 03:00:00",
+        "open_price": 2373.17,
+        "close_price": 2366.46,
+        "volatility_index": 0.0013928105651013212
+    },
+    {
+        "start_time": "2026-05-05 03:00:00",
+        "end_time": "2026-05-05 03:15:00",
+        "open_price": 2366.46,
+        "close_price": 2371.39,
+        "volatility_index": 0.0001733571241320231
+    },
+    {
+        "start_time": "2026-05-05 03:15:00",
+        "end_time": "2026-05-05 03:30:00",
+        "open_price": 2371.39,
+        "close_price": 2375.57,
+        "volatility_index": 0.0008398679845700308
+    },
+    {
+        "start_time": "2026-05-05 03:30:00",
+        "end_time": "2026-05-05 03:45:00",
+        "open_price": 2375.57,
+        "close_price": 2384.47,
+        "volatility_index": 0.00010109306880634605
+    },
+    {
+        "start_time": "2026-05-05 03:45:00",
+        "end_time": "2026-05-05 04:00:00",
+        "open_price": 2384.47,
+        "close_price": 2381.22,
+        "volatility_index": 2.516683514464102e-05
+    },
+    {
+        "start_time": "2026-05-05 04:00:00",
+        "end_time": "2026-05-05 04:15:00",
+        "open_price": 2381.22,
+        "close_price": 2379.06,
+        "volatility_index": 0.000529271663383124
+    },
+    {
+        "start_time": "2026-05-05 04:15:00",
+        "end_time": "2026-05-05 04:30:00",
+        "open_price": 2379.06,
+        "close_price": 2378.7,
+        "volatility_index": 0.0003698628985483454
+    },
+    {
+        "start_time": "2026-05-05 04:30:00",
+        "end_time": "2026-05-05 04:45:00",
+        "open_price": 2378.7,
+        "close_price": 2378.01,
+        "volatility_index": 0.0005544960387139364
+    },
+    {
+        "start_time": "2026-05-05 04:45:00",
+        "end_time": "2026-05-05 05:00:00",
+        "open_price": 2378.01,
+        "close_price": 2380.01,
+        "volatility_index": 2.942833359975694e-05
+    },
+    {
+        "start_time": "2026-05-05 05:00:00",
+        "end_time": "2026-05-05 05:15:00",
+        "open_price": 2380.01,
+        "close_price": 2378.34,
+        "volatility_index": 2.941176470594442e-05
+    },
+    {
+        "start_time": "2026-05-05 05:15:00",
+        "end_time": "2026-05-05 05:30:00",
+        "open_price": 2378.34,
+        "close_price": 2383.96,
+        "volatility_index": 0.0007015332913253847
+    },
+    {
+        "start_time": "2026-05-05 05:30:00",
+        "end_time": "2026-05-05 05:45:00",
+        "open_price": 2383.96,
+        "close_price": 2381.16,
+        "volatility_index": 0.0008172194422790824
+    },
+    {
+        "start_time": "2026-05-05 05:45:00",
+        "end_time": "2026-05-05 06:00:00",
+        "open_price": 2381.16,
+        "close_price": 2379.16,
+        "volatility_index": 0.0007588303112880945
+    },
+    {
+        "start_time": "2026-05-05 06:00:00",
+        "end_time": "2026-05-05 06:15:00",
+        "open_price": 2379.16,
+        "close_price": 2376.65,
+        "volatility_index": 0.0002396700122357931
+    },
+    {
+        "start_time": "2026-05-05 06:15:00",
+        "end_time": "2026-05-05 06:30:00",
+        "open_price": 2376.65,
+        "close_price": 2370.05,
+        "volatility_index": 0.00010520955639448104
+    },
+    {
+        "start_time": "2026-05-05 06:30:00",
+        "end_time": "2026-05-05 06:45:00",
+        "open_price": 2370.05,
+        "close_price": 2372.72,
+        "volatility_index": 0.000316384943451431
+    },
+    {
+        "start_time": "2026-05-05 06:45:00",
+        "end_time": "2026-05-05 07:00:00",
+        "open_price": 2372.72,
+        "close_price": 2377.78,
+        "volatility_index": 0.0003539852843261748
+    },
+    {
+        "start_time": "2026-05-05 07:00:00",
+        "end_time": "2026-05-05 07:15:00",
+        "open_price": 2377.78,
+        "close_price": 2380.58,
+        "volatility_index": 0.0006102822029083743
+    },
+    {
+        "start_time": "2026-05-05 07:15:00",
+        "end_time": "2026-05-05 07:30:00",
+        "open_price": 2380.58,
+        "close_price": 2381.92,
+        "volatility_index": 0.0007776017082017361
+    },
+    {
+        "start_time": "2026-05-05 07:30:00",
+        "end_time": "2026-05-05 07:45:00",
+        "open_price": 2381.92,
+        "close_price": 2384.6,
+        "volatility_index": 0.00041544271926130527
+    },
+    {
+        "start_time": "2026-05-05 07:45:00",
+        "end_time": "2026-05-05 08:00:00",
+        "open_price": 2384.6,
+        "close_price": 2379.79,
+        "volatility_index": 0.0004148751602928158
+    },
+    {
+        "start_time": "2026-05-05 08:00:00",
+        "end_time": "2026-05-05 08:15:00",
+        "open_price": 2379.79,
+        "close_price": 2382.91,
+        "volatility_index": 0.0003531355493990862
+    },
+    {
+        "start_time": "2026-05-05 08:15:00",
+        "end_time": "2026-05-05 08:30:00",
+        "open_price": 2382.91,
+        "close_price": 2377.0,
+        "volatility_index": 0.0006844540743913274
+    },
+    {
+        "start_time": "2026-05-05 08:30:00",
+        "end_time": "2026-05-05 08:45:00",
+        "open_price": 2377.0,
+        "close_price": 2373.04,
+        "volatility_index": 0.00023960251204324656
+    },
+    {
+        "start_time": "2026-05-05 08:45:00",
+        "end_time": "2026-05-05 09:00:00",
+        "open_price": 2373.04,
+        "close_price": 2375.66,
+        "volatility_index": 0.00024020227560062057
+    },
+    {
+        "start_time": "2026-05-05 09:00:00",
+        "end_time": "2026-05-05 09:15:00",
+        "open_price": 2375.66,
+        "close_price": 2367.69,
+        "volatility_index": 1.2631738506296841e-05
+    },
+    {
+        "start_time": "2026-05-05 09:15:00",
+        "end_time": "2026-05-05 09:30:00",
+        "open_price": 2367.69,
+        "close_price": 2370.22,
+        "volatility_index": 0.000514550822437676
+    },
+    {
+        "start_time": "2026-05-05 09:30:00",
+        "end_time": "2026-05-05 09:45:00",
+        "open_price": 2370.22,
+        "close_price": 2367.88,
+        "volatility_index": 0.0
+    },
+    {
+        "start_time": "2026-05-05 09:45:00",
+        "end_time": "2026-05-05 10:00:00",
+        "open_price": 2367.88,
+        "close_price": 2368.55,
+        "volatility_index": 0.0002913654482805672
+    },
+    {
+        "start_time": "2026-05-05 10:00:00",
+        "end_time": "2026-05-05 10:15:00",
+        "open_price": 2368.55,
+        "close_price": 2368.83,
+        "volatility_index": 4.224043254064114e-06
+    },
+    {
+        "start_time": "2026-05-05 10:15:00",
+        "end_time": "2026-05-05 10:30:00",
+        "open_price": 2368.83,
+        "close_price": 2372.89,
+        "volatility_index": 0.00046018550964466165
+    },
+    {
+        "start_time": "2026-05-05 10:30:00",
+        "end_time": "2026-05-05 10:45:00",
+        "open_price": 2372.89,
+        "close_price": 2375.08,
+        "volatility_index": 0.00028662594892159277
+    },
+    {
+        "start_time": "2026-05-05 10:45:00",
+        "end_time": "2026-05-05 11:00:00",
+        "open_price": 2375.08,
+        "close_price": 2377.28,
+        "volatility_index": 0.0003030609152441244
+    },
+    {
+        "start_time": "2026-05-05 11:00:00",
+        "end_time": "2026-05-05 11:15:00",
+        "open_price": 2377.28,
+        "close_price": 2376.93,
+        "volatility_index": 7.575693807293504e-05
+    },
+    {
+        "start_time": "2026-05-05 11:15:00",
+        "end_time": "2026-05-05 11:30:00",
+        "open_price": 2376.93,
+        "close_price": 2376.57,
+        "volatility_index": 4.210650419167461e-05
+    },
+    {
+        "start_time": "2026-05-05 11:30:00",
+        "end_time": "2026-05-05 11:45:00",
+        "open_price": 2376.57,
+        "close_price": 2379.48,
+        "volatility_index": 0.0001893660445642098
+    },
+    {
+        "start_time": "2026-05-05 11:45:00",
+        "end_time": "2026-05-05 12:00:00",
+        "open_price": 2379.48,
+        "close_price": 2378.51,
+        "volatility_index": 4.2013982252120385e-06
+    },
+    {
+        "start_time": "2026-05-05 12:00:00",
+        "end_time": "2026-05-05 12:15:00",
+        "open_price": 2378.51,
+        "close_price": 2381.04,
+        "volatility_index": 0.0002145110410094464
+    },
+    {
+        "start_time": "2026-05-05 12:15:00",
+        "end_time": "2026-05-05 12:30:00",
+        "open_price": 2381.04,
+        "close_price": 2385.55,
+        "volatility_index": 6.724101702038077e-05
+    },
+    {
+        "start_time": "2026-05-05 12:30:00",
+        "end_time": "2026-05-05 12:45:00",
+        "open_price": 2385.55,
+        "close_price": 2387.61,
+        "volatility_index": 0.00013830910828338538
+    },
+    {
+        "start_time": "2026-05-05 12:45:00",
+        "end_time": "2026-05-05 13:00:00",
+        "open_price": 2387.61,
+        "close_price": 2387.23,
+        "volatility_index": 0.0008129059291850371
+    },
+    {
+        "start_time": "2026-05-05 13:00:00",
+        "end_time": "2026-05-05 13:15:00",
+        "open_price": 2387.23,
+        "close_price": 2394.0,
+        "volatility_index": 0.0004734233535970134
+    },
+    {
+        "start_time": "2026-05-05 13:15:00",
+        "end_time": "2026-05-05 13:30:00",
+        "open_price": 2394.0,
+        "close_price": 2389.11,
+        "volatility_index": 0.0005468495621029357
+    },
+    {
+        "start_time": "2026-05-05 13:30:00",
+        "end_time": "2026-05-05 13:45:00",
+        "open_price": 2389.11,
+        "close_price": 2388.68,
+        "volatility_index": 0.0005817627830861927
+    },
+    {
+        "start_time": "2026-05-05 13:45:00",
+        "end_time": "2026-05-05 14:00:00",
+        "open_price": 2388.68,
+        "close_price": 2387.35,
+        "volatility_index": 4.60754212757708e-05
+    },
+    {
+        "start_time": "2026-05-05 14:00:00",
+        "end_time": "2026-05-05 14:15:00",
+        "open_price": 2387.35,
+        "close_price": 2380.75,
+        "volatility_index": 0.00042735042735042583
+    },
+    {
+        "start_time": "2026-05-05 14:15:00",
+        "end_time": "2026-05-05 14:30:00",
+        "open_price": 2380.75,
+        "close_price": 2382.38,
+        "volatility_index": 0.0013440522547418787
+    },
+    {
+        "start_time": "2026-05-05 14:30:00",
+        "end_time": "2026-05-05 14:45:00",
+        "open_price": 2382.38,
+        "close_price": 2376.02,
+        "volatility_index": 4.617328413780708e-05
+    },
+    {
+        "start_time": "2026-05-05 14:45:00",
+        "end_time": "2026-05-05 15:00:00",
+        "open_price": 2376.02,
+        "close_price": 2377.62,
+        "volatility_index": 1.682786357670718e-05
+    },
+    {
+        "start_time": "2026-05-05 15:00:00",
+        "end_time": "2026-05-05 15:15:00",
+        "open_price": 2377.62,
+        "close_price": 2382.58,
+        "volatility_index": 0.00038703109289994764
+    },
+    {
+        "start_time": "2026-05-05 15:15:00",
+        "end_time": "2026-05-05 15:30:00",
+        "open_price": 2382.58,
+        "close_price": 2383.82,
+        "volatility_index": 0.0015304753278991834
+    },
+    {
+        "start_time": "2026-05-05 15:30:00",
+        "end_time": "2026-05-05 15:45:00",
+        "open_price": 2383.82,
+        "close_price": 2384.57,
+        "volatility_index": 0.000457602498761589
+    },
+    {
+        "start_time": "2026-05-05 15:45:00",
+        "end_time": "2026-05-05 16:00:00",
+        "open_price": 2384.57,
+        "close_price": 2380.29,
+        "volatility_index": 0.00021401774249030225
+    },
+    {
+        "start_time": "2026-05-05 16:00:00",
+        "end_time": "2026-05-05 16:15:00",
+        "open_price": 2380.29,
+        "close_price": 2379.29,
+        "volatility_index": 0.00026459359683495
+    },
+    {
+        "start_time": "2026-05-05 16:15:00",
+        "end_time": "2026-05-05 16:30:00",
+        "open_price": 2379.29,
+        "close_price": 2375.33,
+        "volatility_index": 0.00013860887096794894
+    },
+    {
+        "start_time": "2026-05-05 16:30:00",
+        "end_time": "2026-05-05 16:45:00",
+        "open_price": 2375.33,
+        "close_price": 2360.71,
+        "volatility_index": 7.577926342572372e-05
+    },
+    {
+        "start_time": "2026-05-05 16:45:00",
+        "end_time": "2026-05-05 17:00:00",
+        "open_price": 2360.71,
+        "close_price": 2364.51,
+        "volatility_index": 0.0007279776189207388
+    },
+    {
+        "start_time": "2026-05-05 17:00:00",
+        "end_time": "2026-05-05 17:15:00",
+        "open_price": 2364.51,
+        "close_price": 2364.73,
+        "volatility_index": 0.0003003307868666427
+    },
+    {
+        "start_time": "2026-05-05 17:15:00",
+        "end_time": "2026-05-05 17:30:00",
+        "open_price": 2364.73,
+        "close_price": 2364.57,
+        "volatility_index": 0.00038068650466349663
+    },
+    {
+        "start_time": "2026-05-05 17:30:00",
+        "end_time": "2026-05-05 17:45:00",
+        "open_price": 2364.57,
+        "close_price": 2361.43,
+        "volatility_index": 0.000329999492308497
+    },
+    {
+        "start_time": "2026-05-05 17:45:00",
+        "end_time": "2026-05-05 18:00:00",
+        "open_price": 2361.43,
+        "close_price": 2361.53,
+        "volatility_index": 0.00024556085251947746
+    },
+    {
+        "start_time": "2026-05-05 18:00:00",
+        "end_time": "2026-05-05 18:15:00",
+        "open_price": 2361.53,
+        "close_price": 2371.62,
+        "volatility_index": 0.00016090308976290935
+    },
+    {
+        "start_time": "2026-05-05 18:15:00",
+        "end_time": "2026-05-05 18:30:00",
+        "open_price": 2371.62,
+        "close_price": 2370.71,
+        "volatility_index": 0.0013044854881267831
+    },
+    {
+        "start_time": "2026-05-05 18:30:00",
+        "end_time": "2026-05-05 18:45:00",
+        "open_price": 2370.71,
+        "close_price": 2370.39,
+        "volatility_index": 0.0004092274460831824
+    },
+    {
+        "start_time": "2026-05-05 18:45:00",
+        "end_time": "2026-05-05 19:00:00",
+        "open_price": 2370.39,
+        "close_price": 2370.71,
+        "volatility_index": 0.0006836741153382064
+    },
+    {
+        "start_time": "2026-05-05 19:00:00",
+        "end_time": "2026-05-05 19:15:00",
+        "open_price": 2370.71,
+        "close_price": 2368.95,
+        "volatility_index": 0.00026567817517053616
+    },
+    {
+        "start_time": "2026-05-05 19:15:00",
+        "end_time": "2026-05-05 19:30:00",
+        "open_price": 2368.95,
+        "close_price": 2369.82,
+        "volatility_index": 0.00035050675675663
+    },
+    {
+        "start_time": "2026-05-05 19:30:00",
+        "end_time": "2026-05-05 19:45:00",
+        "open_price": 2369.82,
+        "close_price": 2372.98,
+        "volatility_index": 0.00029097595020521894
+    },
+    {
+        "start_time": "2026-05-05 19:45:00",
+        "end_time": "2026-05-05 20:00:00",
+        "open_price": 2372.98,
+        "close_price": 2370.36,
+        "volatility_index": 0.00032472598609167846
+    },
+    {
+        "start_time": "2026-05-05 20:00:00",
+        "end_time": "2026-05-05 20:15:00",
+        "open_price": 2370.36,
+        "close_price": 2379.31,
+        "volatility_index": 0.000366786820970022
+    },
+    {
+        "start_time": "2026-05-05 20:15:00",
+        "end_time": "2026-05-05 20:30:00",
+        "open_price": 2379.31,
+        "close_price": 2379.83,
+        "volatility_index": 0.0019198625782574918
+    },
+    {
+        "start_time": "2026-05-05 20:30:00",
+        "end_time": "2026-05-05 20:45:00",
+        "open_price": 2379.83,
+        "close_price": 2382.58,
+        "volatility_index": 0.00034436273995164246
+    },
+    {
+        "start_time": "2026-05-05 20:45:00",
+        "end_time": "2026-05-05 21:00:00",
+        "open_price": 2382.58,
+        "close_price": 2381.11,
+        "volatility_index": 0.0008427849640452179
+    },
+    {
+        "start_time": "2026-05-05 21:00:00",
+        "end_time": "2026-05-05 21:15:00",
+        "open_price": 2381.11,
+        "close_price": 2376.45,
+        "volatility_index": 0.0002519674458059118
+    },
+    {
+        "start_time": "2026-05-05 21:15:00",
+        "end_time": "2026-05-05 21:30:00",
+        "open_price": 2376.45,
+        "close_price": 2374.54,
+        "volatility_index": 0.0010123200611591443
+    },
+    {
+        "start_time": "2026-05-05 21:30:00",
+        "end_time": "2026-05-05 21:45:00",
+        "open_price": 2374.54,
+        "close_price": 2370.11,
+        "volatility_index": 0.0013541530865858187
+    },
+    {
+        "start_time": "2026-05-05 21:45:00",
+        "end_time": "2026-05-05 22:00:00",
+        "open_price": 2370.11,
+        "close_price": 2374.19,
+        "volatility_index": 0.0004764615352181867
+    },
+    {
+        "start_time": "2026-05-05 22:00:00",
+        "end_time": "2026-05-05 22:15:00",
+        "open_price": 2374.19,
+        "close_price": 2373.66,
+        "volatility_index": 0.0006734431887535086
+    },
+    {
+        "start_time": "2026-05-05 22:15:00",
+        "end_time": "2026-05-05 22:30:00",
+        "open_price": 2373.66,
+        "close_price": 2375.75,
+        "volatility_index": 0.0006911461647711725
+    },
+    {
+        "start_time": "2026-05-05 22:30:00",
+        "end_time": "2026-05-05 22:45:00",
+        "open_price": 2375.75,
+        "close_price": 2360.44,
+        "volatility_index": 0.00010515999040938695
+    },
+    {
+        "start_time": "2026-05-05 22:45:00",
+        "end_time": "2026-05-05 23:00:00",
+        "open_price": 2360.44,
+        "close_price": 2366.22,
+        "volatility_index": 0.00137465209422305
+    },
+    {
+        "start_time": "2026-05-05 23:00:00",
+        "end_time": "2026-05-05 23:15:00",
+        "open_price": 2366.22,
+        "close_price": 2368.69,
+        "volatility_index": 6.760725256815814e-05
+    },
+    {
+        "start_time": "2026-05-05 23:15:00",
+        "end_time": "2026-05-05 23:30:00",
+        "open_price": 2368.69,
+        "close_price": 2357.29,
+        "volatility_index": 0.0003715117997211692
+    },
+    {
+        "start_time": "2026-05-05 23:30:00",
+        "end_time": "2026-05-05 23:45:00",
+        "open_price": 2357.29,
+        "close_price": 2357.78,
+        "volatility_index": 0.001076969391173077
+    },
+    {
+        "start_time": "2026-05-05 23:45:00",
+        "end_time": "2026-05-06 00:00:00",
+        "open_price": 2357.78,
+        "close_price": 2359.29,
+        "volatility_index": 0.0004494725058517002
+    },
+    {
+        "start_time": "2026-05-06 00:00:00",
+        "end_time": "2026-05-06 00:15:00",
+        "open_price": 2359.29,
+        "close_price": 2362.8,
+        "volatility_index": 0.0003431025791994502
+    },
+    {
+        "start_time": "2026-05-06 00:15:00",
+        "end_time": "2026-05-06 00:30:00",
+        "open_price": 2362.8,
+        "close_price": 2355.97,
+        "volatility_index": 0.0003639425986348144
+    },
+    {
+        "start_time": "2026-05-06 00:30:00",
+        "end_time": "2026-05-06 00:45:00",
+        "open_price": 2355.97,
+        "close_price": 2359.64,
+        "volatility_index": 0.0006659597030753694
+    },
+    {
+        "start_time": "2026-05-06 00:45:00",
+        "end_time": "2026-05-06 01:00:00",
+        "open_price": 2359.64,
+        "close_price": 2363.22,
+        "volatility_index": 0.0004788318198576391
+    },
+    {
+        "start_time": "2026-05-06 01:00:00",
+        "end_time": "2026-05-06 01:15:00",
+        "open_price": 2363.22,
+        "close_price": 2367.53,
+        "volatility_index": 0.00022003969177508687
+    },
+    {
+        "start_time": "2026-05-06 01:15:00",
+        "end_time": "2026-05-06 01:30:00",
+        "open_price": 2367.53,
+        "close_price": 2368.8,
+        "volatility_index": 0.0005874149516120752
+    },
+    {
+        "start_time": "2026-05-06 01:30:00",
+        "end_time": "2026-05-06 01:45:00",
+        "open_price": 2368.8,
+        "close_price": 2369.02,
+        "volatility_index": 0.0009657190811752647
+    },
+    {
+        "start_time": "2026-05-06 01:45:00",
+        "end_time": "2026-05-06 02:00:00",
+        "open_price": 2369.02,
+        "close_price": 2371.91,
+        "volatility_index": 0.0002573470472591044
+    },
+    {
+        "start_time": "2026-05-06 02:00:00",
+        "end_time": "2026-05-06 02:15:00",
+        "open_price": 2371.91,
+        "close_price": 2370.49,
+        "volatility_index": 6.747837528953138e-05
+    },
+    {
+        "start_time": "2026-05-06 02:15:00",
+        "end_time": "2026-05-06 02:30:00",
+        "open_price": 2370.49,
+        "close_price": 2362.14,
+        "volatility_index": 0.0002742303619419628
+    },
+    {
+        "start_time": "2026-05-06 02:30:00",
+        "end_time": "2026-05-06 02:45:00",
+        "open_price": 2362.14,
+        "close_price": 2362.8,
+        "volatility_index": 0.00015233065908404342
+    },
+    {
+        "start_time": "2026-05-06 02:45:00",
+        "end_time": "2026-05-06 03:00:00",
+        "open_price": 2362.8,
+        "close_price": 2368.4,
+        "volatility_index": 0.0004865932968600717
+    },
+    {
+        "start_time": "2026-05-06 03:00:00",
+        "end_time": "2026-05-06 03:15:00",
+        "open_price": 2368.4,
+        "close_price": 2367.03,
+        "volatility_index": 8.44259457817298e-05
+    },
+    {
+        "start_time": "2026-05-06 03:15:00",
+        "end_time": "2026-05-06 03:30:00",
+        "open_price": 2367.03,
+        "close_price": 2375.12,
+        "volatility_index": 0.00016888611165066791
+    },
+    {
+        "start_time": "2026-05-06 03:30:00",
+        "end_time": "2026-05-06 03:45:00",
+        "open_price": 2375.12,
+        "close_price": 2375.24,
+        "volatility_index": 0.00037905749459854476
+    },
+    {
+        "start_time": "2026-05-06 03:45:00",
+        "end_time": "2026-05-06 04:00:00",
+        "open_price": 2375.24,
+        "close_price": 2375.58,
+        "volatility_index": 7.57917075450143e-05
+    },
+    {
+        "start_time": "2026-05-06 04:00:00",
+        "end_time": "2026-05-06 04:15:00",
+        "open_price": 2375.58,
+        "close_price": 2376.2,
+        "volatility_index": 0.0002482423181625615
+    },
+    {
+        "start_time": "2026-05-06 04:15:00",
+        "end_time": "2026-05-06 04:30:00",
+        "open_price": 2376.2,
+        "close_price": 2371.52,
+        "volatility_index": 0.0003324076411680421
+    },
+    {
+        "start_time": "2026-05-06 04:30:00",
+        "end_time": "2026-05-06 04:45:00",
+        "open_price": 2371.52,
+        "close_price": 2370.09,
+        "volatility_index": 0.0011157800776414595
+    },
+    {
+        "start_time": "2026-05-06 04:45:00",
+        "end_time": "2026-05-06 05:00:00",
+        "open_price": 2370.09,
+        "close_price": 2364.84,
+        "volatility_index": 2.954134944888054e-05
+    },
+    {
+        "start_time": "2026-05-06 05:00:00",
+        "end_time": "2026-05-06 05:15:00",
+        "open_price": 2364.84,
+        "close_price": 2363.4,
+        "volatility_index": 0.0003933394519470834
+    },
+    {
+        "start_time": "2026-05-06 05:15:00",
+        "end_time": "2026-05-06 05:30:00",
+        "open_price": 2363.4,
+        "close_price": 2364.19,
+        "volatility_index": 0.000385284666093888
+    },
+    {
+        "start_time": "2026-05-06 05:30:00",
+        "end_time": "2026-05-06 05:45:00",
+        "open_price": 2364.19,
+        "close_price": 2359.13,
+        "volatility_index": 0.00028775517112977766
+    },
+    {
+        "start_time": "2026-05-06 05:45:00",
+        "end_time": "2026-05-06 06:00:00",
+        "open_price": 2359.13,
+        "close_price": 2363.88,
+        "volatility_index": 0.00023314469807744764
+    },
+    {
+        "start_time": "2026-05-06 06:00:00",
+        "end_time": "2026-05-06 06:15:00",
+        "open_price": 2363.88,
+        "close_price": 2362.01,
+        "volatility_index": 0.00015656604124902884
+    },
+    {
+        "start_time": "2026-05-06 06:15:00",
+        "end_time": "2026-05-06 06:30:00",
+        "open_price": 2362.01,
+        "close_price": 2364.24,
+        "volatility_index": 0.00011431039081477579
+    },
+    {
+        "start_time": "2026-05-06 06:30:00",
+        "end_time": "2026-05-06 06:45:00",
+        "open_price": 2364.24,
+        "close_price": 2369.69,
+        "volatility_index": 0.0003807348181992243
+    },
+    {
+        "start_time": "2026-05-06 06:45:00",
+        "end_time": "2026-05-06 07:00:00",
+        "open_price": 2369.69,
+        "close_price": 2369.36,
+        "volatility_index": 0.00035053932375461727
+    },
+    {
+        "start_time": "2026-05-06 07:00:00",
+        "end_time": "2026-05-06 07:15:00",
+        "open_price": 2369.36,
+        "close_price": 2368.91,
+        "volatility_index": 0.00035465185010052913
+    },
+    {
+        "start_time": "2026-05-06 07:15:00",
+        "end_time": "2026-05-06 07:30:00",
+        "open_price": 2368.91,
+        "close_price": 2372.78,
+        "volatility_index": 0.0004048804969908337
+    },
+    {
+        "start_time": "2026-05-06 07:30:00",
+        "end_time": "2026-05-06 07:45:00",
+        "open_price": 2372.78,
+        "close_price": 2370.57,
+        "volatility_index": 0.00014750505731631058
+    },
+    {
+        "start_time": "2026-05-06 07:45:00",
+        "end_time": "2026-05-06 08:00:00",
+        "open_price": 2370.57,
+        "close_price": 2370.3,
+        "volatility_index": 2.5323828456436104e-05
+    },
+    {
+        "start_time": "2026-05-06 08:00:00",
+        "end_time": "2026-05-06 08:15:00",
+        "open_price": 2370.3,
+        "close_price": 2375.07,
+        "volatility_index": 5.063782561176566e-05
+    },
+    {
+        "start_time": "2026-05-06 08:15:00",
+        "end_time": "2026-05-06 08:30:00",
+        "open_price": 2375.07,
+        "close_price": 2376.28,
+        "volatility_index": 0.0009691269851304085
+    },
+    {
+        "start_time": "2026-05-06 08:30:00",
+        "end_time": "2026-05-06 08:45:00",
+        "open_price": 2376.28,
+        "close_price": 2381.39,
+        "volatility_index": 0.00011789473684209462
+    },
+    {
+        "start_time": "2026-05-06 08:45:00",
+        "end_time": "2026-05-06 09:00:00",
+        "open_price": 2381.39,
+        "close_price": 2393.57,
+        "volatility_index": 2.9388180074141346e-05
+    },
+    {
+        "start_time": "2026-05-06 09:00:00",
+        "end_time": "2026-05-06 09:15:00",
+        "open_price": 2393.57,
+        "close_price": 2390.58,
+        "volatility_index": 0.0005355133188020833
+    },
+    {
+        "start_time": "2026-05-06 09:15:00",
+        "end_time": "2026-05-06 09:30:00",
+        "open_price": 2390.58,
+        "close_price": 2388.83,
+        "volatility_index": 0.0009311725675726912
+    },
+    {
+        "start_time": "2026-05-06 09:30:00",
+        "end_time": "2026-05-06 09:45:00",
+        "open_price": 2388.83,
+        "close_price": 2416.79,
+        "volatility_index": 0.00028914208609731595
+    },
+    {
+        "start_time": "2026-05-06 09:45:00",
+        "end_time": "2026-05-06 10:00:00",
+        "open_price": 2416.79,
+        "close_price": 2411.9,
+        "volatility_index": 0.0003896469964019822
+    },
+    {
+        "start_time": "2026-05-06 10:00:00",
+        "end_time": "2026-05-06 10:15:00",
+        "open_price": 2411.9,
+        "close_price": 2409.97,
+        "volatility_index": 0.00016179283050354876
+    },
+    {
+        "start_time": "2026-05-06 10:15:00",
+        "end_time": "2026-05-06 10:30:00",
+        "open_price": 2409.97,
+        "close_price": 2410.15,
+        "volatility_index": 0.0005726117319013735
+    },
+    {
+        "start_time": "2026-05-06 10:30:00",
+        "end_time": "2026-05-06 10:45:00",
+        "open_price": 2410.15,
+        "close_price": 2408.69,
+        "volatility_index": 0.0005808188716349694
+    },
+    {
+        "start_time": "2026-05-06 10:45:00",
+        "end_time": "2026-05-06 11:00:00",
+        "open_price": 2408.69,
+        "close_price": 2408.97,
+        "volatility_index": 0.0012931784834995241
+    },
+    {
+        "start_time": "2026-05-06 11:00:00",
+        "end_time": "2026-05-06 11:15:00",
+        "open_price": 2408.97,
+        "close_price": 2412.83,
+        "volatility_index": 0.0005555486457465841
+    },
+    {
+        "start_time": "2026-05-06 11:15:00",
+        "end_time": "2026-05-06 11:30:00",
+        "open_price": 2412.83,
+        "close_price": 2413.99,
+        "volatility_index": 0.00022383883603804833
+    },
+    {
+        "start_time": "2026-05-06 11:30:00",
+        "end_time": "2026-05-06 11:45:00",
+        "open_price": 2413.99,
+        "close_price": 2408.71,
+        "volatility_index": 0.0004596102008621594
+    },
+    {
+        "start_time": "2026-05-06 11:45:00",
+        "end_time": "2026-05-06 12:00:00",
+        "open_price": 2408.71,
+        "close_price": 2409.71,
+        "volatility_index": 0.0005146381346856632
+    },
+    {
+        "start_time": "2026-05-06 12:00:00",
+        "end_time": "2026-05-06 12:15:00",
+        "open_price": 2409.71,
+        "close_price": 2402.01,
+        "volatility_index": 0.0002365341522119202
+    },
+    {
+        "start_time": "2026-05-06 12:15:00",
+        "end_time": "2026-05-06 12:30:00",
+        "open_price": 2402.01,
+        "close_price": 2408.66,
+        "volatility_index": 0.00019106560611414913
+    },
+    {
+        "start_time": "2026-05-06 12:30:00",
+        "end_time": "2026-05-06 12:45:00",
+        "open_price": 2408.66,
+        "close_price": 2408.16,
+        "volatility_index": 2.0761101999333675e-05
+    },
+    {
+        "start_time": "2026-05-06 12:45:00",
+        "end_time": "2026-05-06 13:00:00",
+        "open_price": 2408.16,
+        "close_price": 2404.28,
+        "volatility_index": 0.0003696873026949321
+    },
+    {
+        "start_time": "2026-05-06 13:00:00",
+        "end_time": "2026-05-06 13:15:00",
+        "open_price": 2404.28,
+        "close_price": 2388.77,
+        "volatility_index": 0.00013312200215498393
+    },
+    {
+        "start_time": "2026-05-06 13:15:00",
+        "end_time": "2026-05-06 13:30:00",
+        "open_price": 2388.77,
+        "close_price": 2382.03,
+        "volatility_index": 0.0007606469678604899
+    },
+    {
+        "start_time": "2026-05-06 13:30:00",
+        "end_time": "2026-05-06 13:45:00",
+        "open_price": 2382.03,
+        "close_price": 2376.24,
+        "volatility_index": 0.00042812172088146916
+    },
+    {
+        "start_time": "2026-05-06 13:45:00",
+        "end_time": "2026-05-06 14:00:00",
+        "open_price": 2376.24,
+        "close_price": 2367.17,
+        "volatility_index": 0.0005010568510050994
+    },
+    {
+        "start_time": "2026-05-06 14:00:00",
+        "end_time": "2026-05-06 14:15:00",
+        "open_price": 2367.17,
+        "close_price": 2357.0,
+        "volatility_index": 0.0008608030786368959
+    },
+    {
+        "start_time": "2026-05-06 14:15:00",
+        "end_time": "2026-05-06 14:30:00",
+        "open_price": 2357.0,
+        "close_price": 2361.54,
+        "volatility_index": 0.00021230701292529464
+    },
+    {
+        "start_time": "2026-05-06 14:30:00",
+        "end_time": "2026-05-06 14:45:00",
+        "open_price": 2361.54,
+        "close_price": 2368.53,
+        "volatility_index": 0.0006045156899300297
+    },
+    {
+        "start_time": "2026-05-06 14:45:00",
+        "end_time": "2026-05-06 15:00:00",
+        "open_price": 2368.53,
+        "close_price": 2358.02,
+        "volatility_index": 0.00048620858771197817
+    },
+    {
+        "start_time": "2026-05-06 15:00:00",
+        "end_time": "2026-05-06 15:15:00",
+        "open_price": 2358.02,
+        "close_price": 2355.75,
+        "volatility_index": 0.00032652991989412516
+    },
+    {
+        "start_time": "2026-05-06 15:15:00",
+        "end_time": "2026-05-06 15:30:00",
+        "open_price": 2355.75,
+        "close_price": 2358.68,
+        "volatility_index": 0.0010817919565585532
+    },
+    {
+        "start_time": "2026-05-06 15:30:00",
+        "end_time": "2026-05-06 15:45:00",
+        "open_price": 2358.68,
+        "close_price": 2358.18,
+        "volatility_index": 7.202932017036368e-05
+    },
+    {
+        "start_time": "2026-05-06 15:45:00",
+        "end_time": "2026-05-06 16:00:00",
+        "open_price": 2358.18,
+        "close_price": 2357.53,
+        "volatility_index": 0.0002631601286937624
+    },
+    {
+        "start_time": "2026-05-06 16:00:00",
+        "end_time": "2026-05-06 16:15:00",
+        "open_price": 2357.53,
+        "close_price": 2361.78,
+        "volatility_index": 0.0004497375823635519
+    },
+    {
+        "start_time": "2026-05-06 16:15:00",
+        "end_time": "2026-05-06 16:30:00",
+        "open_price": 2361.78,
+        "close_price": 2349.94,
+        "volatility_index": 0.00041476741282475693
+    },
+    {
+        "start_time": "2026-05-06 16:30:00",
+        "end_time": "2026-05-06 16:45:00",
+        "open_price": 2349.94,
+        "close_price": 2357.58,
+        "volatility_index": 0.0002335823462710218
+    },
+    {
+        "start_time": "2026-05-06 16:45:00",
+        "end_time": "2026-05-06 17:00:00",
+        "open_price": 2357.58,
+        "close_price": 2356.81,
+        "volatility_index": 0.0003902753562323724
+    },
+    {
+        "start_time": "2026-05-06 17:00:00",
+        "end_time": "2026-05-06 17:15:00",
+        "open_price": 2356.81,
+        "close_price": 2358.04,
+        "volatility_index": 0.0008487523340690029
+    },
+    {
+        "start_time": "2026-05-06 17:15:00",
+        "end_time": "2026-05-06 17:30:00",
+        "open_price": 2358.04,
+        "close_price": 2352.35,
+        "volatility_index": 0.00023739979397086053
+    },
+    {
+        "start_time": "2026-05-06 17:30:00",
+        "end_time": "2026-05-06 17:45:00",
+        "open_price": 2352.35,
+        "close_price": 2352.01,
+        "volatility_index": 0.00019545524074993104
+    },
+    {
+        "start_time": "2026-05-06 17:45:00",
+        "end_time": "2026-05-06 18:00:00",
+        "open_price": 2352.01,
+        "close_price": 2348.88,
+        "volatility_index": 0.000493831365103059
+    },
+    {
+        "start_time": "2026-05-06 18:00:00",
+        "end_time": "2026-05-06 18:15:00",
+        "open_price": 2348.88,
+        "close_price": 2348.42,
+        "volatility_index": 3.406299098607235e-05
+    },
+    {
+        "start_time": "2026-05-06 18:15:00",
+        "end_time": "2026-05-06 18:30:00",
+        "open_price": 2348.42,
+        "close_price": 2343.55,
+        "volatility_index": 0.0027145336559424305
+    },
+    {
+        "start_time": "2026-05-06 18:30:00",
+        "end_time": "2026-05-06 18:45:00",
+        "open_price": 2343.55,
+        "close_price": 2344.98,
+        "volatility_index": 0.00026433370851663973
+    },
+    {
+        "start_time": "2026-05-06 18:45:00",
+        "end_time": "2026-05-06 19:00:00",
+        "open_price": 2344.98,
+        "close_price": 2343.71,
+        "volatility_index": 0.0006697580765571143
+    },
+    {
+        "start_time": "2026-05-06 19:00:00",
+        "end_time": "2026-05-06 19:15:00",
+        "open_price": 2343.71,
+        "close_price": 2343.86,
+        "volatility_index": 0.00043052737472093483
+    },
+    {
+        "start_time": "2026-05-06 19:15:00",
+        "end_time": "2026-05-06 19:30:00",
+        "open_price": 2343.86,
+        "close_price": 2343.59,
+        "volatility_index": 0.00034585085715499453
+    },
+    {
+        "start_time": "2026-05-06 19:30:00",
+        "end_time": "2026-05-06 19:45:00",
+        "open_price": 2343.59,
+        "close_price": 2344.38,
+        "volatility_index": 0.00030313510005597344
+    },
+    {
+        "start_time": "2026-05-06 19:45:00",
+        "end_time": "2026-05-06 20:00:00",
+        "open_price": 2344.38,
+        "close_price": 2347.32,
+        "volatility_index": 0.0005501464924961841
+    },
+    {
+        "start_time": "2026-05-06 20:00:00",
+        "end_time": "2026-05-06 20:15:00",
+        "open_price": 2347.32,
+        "close_price": 2352.12,
+        "volatility_index": 0.00046006585757574214
+    },
+    {
+        "start_time": "2026-05-06 20:15:00",
+        "end_time": "2026-05-06 20:30:00",
+        "open_price": 2352.12,
+        "close_price": 2351.58,
+        "volatility_index": 2.124856572183198e-05
+    },
+    {
+        "start_time": "2026-05-06 20:30:00",
+        "end_time": "2026-05-06 20:45:00",
+        "open_price": 2351.58,
+        "close_price": 2346.24,
+        "volatility_index": 0.0008070373658300989
+    },
+    {
+        "start_time": "2026-05-06 20:45:00",
+        "end_time": "2026-05-06 21:00:00",
+        "open_price": 2346.24,
+        "close_price": 2349.6,
+        "volatility_index": 0.00019603665033030016
+    },
+    {
+        "start_time": "2026-05-06 21:00:00",
+        "end_time": "2026-05-06 21:15:00",
+        "open_price": 2349.6,
+        "close_price": 2347.61,
+        "volatility_index": 0.00017457059890479965
+    },
+    {
+        "start_time": "2026-05-06 21:15:00",
+        "end_time": "2026-05-06 21:30:00",
+        "open_price": 2347.61,
+        "close_price": 2350.51,
+        "volatility_index": 0.0003665079885957212
+    },
+    {
+        "start_time": "2026-05-06 21:30:00",
+        "end_time": "2026-05-06 21:45:00",
+        "open_price": 2350.51,
+        "close_price": 2354.41,
+        "volatility_index": 0.0002084778141312471
+    },
+    {
+        "start_time": "2026-05-06 21:45:00",
+        "end_time": "2026-05-06 22:00:00",
+        "open_price": 2354.41,
+        "close_price": 2353.41,
+        "volatility_index": 0.0003269430821815078
+    },
+    {
+        "start_time": "2026-05-06 22:00:00",
+        "end_time": "2026-05-06 22:15:00",
+        "open_price": 2353.41,
+        "close_price": 2349.51,
+        "volatility_index": 0.0005436790934150171
+    },
+    {
+        "start_time": "2026-05-06 22:15:00",
+        "end_time": "2026-05-06 22:30:00",
+        "open_price": 2349.51,
+        "close_price": 2344.34,
+        "volatility_index": 3.405052246296947e-05
+    },
+    {
+        "start_time": "2026-05-06 22:30:00",
+        "end_time": "2026-05-06 22:45:00",
+        "open_price": 2344.34,
+        "close_price": 2347.05,
+        "volatility_index": 0.00021328965161271363
+    },
+    {
+        "start_time": "2026-05-06 22:45:00",
+        "end_time": "2026-05-06 23:00:00",
+        "open_price": 2347.05,
+        "close_price": 2346.07,
+        "volatility_index": 4.261502861702127e-06
+    },
+    {
+        "start_time": "2026-05-06 23:00:00",
+        "end_time": "2026-05-06 23:15:00",
+        "open_price": 2346.07,
+        "close_price": 2343.31,
+        "volatility_index": 1.2783582471032062e-05
+    },
+    {
+        "start_time": "2026-05-06 23:15:00",
+        "end_time": "2026-05-06 23:30:00",
+        "open_price": 2343.31,
+        "close_price": 2348.36,
+        "volatility_index": 2.133160405115575e-05
+    },
+    {
+        "start_time": "2026-05-06 23:30:00",
+        "end_time": "2026-05-06 23:45:00",
+        "open_price": 2348.36,
+        "close_price": 2347.66,
+        "volatility_index": 2.555638377166325e-05
+    },
+    {
+        "start_time": "2026-05-06 23:45:00",
+        "end_time": "2026-05-07 00:00:00",
+        "open_price": 2347.66,
+        "close_price": 2349.67,
+        "volatility_index": 0.00015756749850970309
+    },
+    {
+        "start_time": "2026-05-07 00:00:00",
+        "end_time": "2026-05-07 00:15:00",
+        "open_price": 2349.67,
+        "close_price": 2348.75,
+        "volatility_index": 0.00013193285894241846
+    },
+    {
+        "start_time": "2026-05-07 00:15:00",
+        "end_time": "2026-05-07 00:30:00",
+        "open_price": 2348.75,
+        "close_price": 2343.24,
+        "volatility_index": 0.000582815039180451
+    },
+    {
+        "start_time": "2026-05-07 00:30:00",
+        "end_time": "2026-05-07 00:45:00",
+        "open_price": 2343.24,
+        "close_price": 2335.31,
+        "volatility_index": 1.7060406634739067e-05
+    },
+    {
+        "start_time": "2026-05-07 00:45:00",
+        "end_time": "2026-05-07 01:00:00",
+        "open_price": 2335.31,
+        "close_price": 2328.05,
+        "volatility_index": 0.00019675693247389603
+    },
+    {
+        "start_time": "2026-05-07 01:00:00",
+        "end_time": "2026-05-07 01:15:00",
+        "open_price": 2328.05,
+        "close_price": 2327.81,
+        "volatility_index": 0.001050591332835804
+    },
+    {
+        "start_time": "2026-05-07 01:15:00",
+        "end_time": "2026-05-07 01:30:00",
+        "open_price": 2327.81,
+        "close_price": 2330.79,
+        "volatility_index": 0.00016762441814999196
+    },
+    {
+        "start_time": "2026-05-07 01:30:00",
+        "end_time": "2026-05-07 01:45:00",
+        "open_price": 2330.79,
+        "close_price": 2333.13,
+        "volatility_index": 0.0007391681779502779
+    },
+    {
+        "start_time": "2026-05-07 01:45:00",
+        "end_time": "2026-05-07 02:00:00",
+        "open_price": 2333.13,
+        "close_price": 2325.93,
+        "volatility_index": 4.2852429090078914e-05
+    },
+    {
+        "start_time": "2026-05-07 02:00:00",
+        "end_time": "2026-05-07 02:15:00",
+        "open_price": 2325.93,
+        "close_price": 2314.51,
+        "volatility_index": 0.00013327028072740443
+    },
+    {
+        "start_time": "2026-05-07 02:15:00",
+        "end_time": "2026-05-07 02:30:00",
+        "open_price": 2314.51,
+        "close_price": 2316.72,
+        "volatility_index": 0.0008720089445669599
+    },
+    {
+        "start_time": "2026-05-07 02:30:00",
+        "end_time": "2026-05-07 02:45:00",
+        "open_price": 2316.72,
+        "close_price": 2316.31,
+        "volatility_index": 0.00019861316200797674
+    },
+    {
+        "start_time": "2026-05-07 02:45:00",
+        "end_time": "2026-05-07 03:00:00",
+        "open_price": 2316.31,
+        "close_price": 2320.99,
+        "volatility_index": 0.00012951690195550647
+    },
+    {
+        "start_time": "2026-05-07 03:00:00",
+        "end_time": "2026-05-07 03:15:00",
+        "open_price": 2320.99,
+        "close_price": 2318.69,
+        "volatility_index": 0.0004048739937374535
+    },
+    {
+        "start_time": "2026-05-07 03:15:00",
+        "end_time": "2026-05-07 03:30:00",
+        "open_price": 2318.69,
+        "close_price": 2318.95,
+        "volatility_index": 3.0182301098635733e-05
+    },
+    {
+        "start_time": "2026-05-07 03:30:00",
+        "end_time": "2026-05-07 03:45:00",
+        "open_price": 2318.95,
+        "close_price": 2322.17,
+        "volatility_index": 3.018802829057865e-05
+    },
+    {
+        "start_time": "2026-05-07 03:45:00",
+        "end_time": "2026-05-07 04:00:00",
+        "open_price": 2322.17,
+        "close_price": 2320.99,
+        "volatility_index": 0.00033173926155694033
+    },
+    {
+        "start_time": "2026-05-07 04:00:00",
+        "end_time": "2026-05-07 04:15:00",
+        "open_price": 2320.99,
+        "close_price": 2322.94,
+        "volatility_index": 0.00028433568843722057
+    },
+    {
+        "start_time": "2026-05-07 04:15:00",
+        "end_time": "2026-05-07 04:30:00",
+        "open_price": 2322.94,
+        "close_price": 2324.86,
+        "volatility_index": 0.0004568591365361474
+    },
+    {
+        "start_time": "2026-05-07 04:30:00",
+        "end_time": "2026-05-07 04:45:00",
+        "open_price": 2324.86,
+        "close_price": 2323.0,
+        "volatility_index": 8.60414892059902e-05
+    },
+    {
+        "start_time": "2026-05-07 04:45:00",
+        "end_time": "2026-05-07 05:00:00",
+        "open_price": 2323.0,
+        "close_price": 2326.3,
+        "volatility_index": 0.00028843380444198985
+    },
+    {
+        "start_time": "2026-05-07 05:00:00",
+        "end_time": "2026-05-07 05:15:00",
+        "open_price": 2326.3,
+        "close_price": 2330.09,
+        "volatility_index": 1.2898232941926935e-05
+    },
+    {
+        "start_time": "2026-05-07 05:15:00",
+        "end_time": "2026-05-07 05:30:00",
+        "open_price": 2330.09,
+        "close_price": 2330.89,
+        "volatility_index": 0.0003389248788021604
+    },
+    {
+        "start_time": "2026-05-07 05:30:00",
+        "end_time": "2026-05-07 05:45:00",
+        "open_price": 2330.89,
+        "close_price": 2330.33,
+        "volatility_index": 0.0014258718433257656
+    },
+    {
+        "start_time": "2026-05-07 05:45:00",
+        "end_time": "2026-05-07 06:00:00",
+        "open_price": 2330.33,
+        "close_price": 2330.39,
+        "volatility_index": 0.0002017444455892914
+    },
+    {
+        "start_time": "2026-05-07 06:00:00",
+        "end_time": "2026-05-07 06:15:00",
+        "open_price": 2330.39,
+        "close_price": 2320.61,
+        "volatility_index": 3.0055559849362368e-05
+    },
+    {
+        "start_time": "2026-05-07 06:15:00",
+        "end_time": "2026-05-07 06:30:00",
+        "open_price": 2320.61,
+        "close_price": 2322.69,
+        "volatility_index": 0.0003015019102299288
+    },
+    {
+        "start_time": "2026-05-07 06:30:00",
+        "end_time": "2026-05-07 06:45:00",
+        "open_price": 2322.69,
+        "close_price": 2335.54,
+        "volatility_index": 0.00017235139001381405
+    },
+    {
+        "start_time": "2026-05-07 06:45:00",
+        "end_time": "2026-05-07 07:00:00",
+        "open_price": 2335.54,
+        "close_price": 2336.39,
+        "volatility_index": 0.0007669237360754533
+    },
+    {
+        "start_time": "2026-05-07 07:00:00",
+        "end_time": "2026-05-07 07:15:00",
+        "open_price": 2336.39,
+        "close_price": 2342.71,
+        "volatility_index": 8.991650610146174e-05
+    },
+    {
+        "start_time": "2026-05-07 07:15:00",
+        "end_time": "2026-05-07 07:30:00",
+        "open_price": 2342.71,
+        "close_price": 2339.36,
+        "volatility_index": 0.0007136752136751578
+    },
+    {
+        "start_time": "2026-05-07 07:30:00",
+        "end_time": "2026-05-07 07:45:00",
+        "open_price": 2339.36,
+        "close_price": 2344.47,
+        "volatility_index": 0.0001325114772037228
+    },
+    {
+        "start_time": "2026-05-07 07:45:00",
+        "end_time": "2026-05-07 08:00:00",
+        "open_price": 2344.47,
+        "close_price": 2343.66,
+        "volatility_index": 0.0003026440862917701
+    },
+    {
+        "start_time": "2026-05-07 08:00:00",
+        "end_time": "2026-05-07 08:15:00",
+        "open_price": 2343.66,
+        "close_price": 2340.81,
+        "volatility_index": 0.0001323084408517694
+    },
+    {
+        "start_time": "2026-05-07 08:15:00",
+        "end_time": "2026-05-07 08:30:00",
+        "open_price": 2340.81,
+        "close_price": 2336.68,
+        "volatility_index": 0.00028194404692238884
+    },
+    {
+        "start_time": "2026-05-07 08:30:00",
+        "end_time": "2026-05-07 08:45:00",
+        "open_price": 2336.68,
+        "close_price": 2333.22,
+        "volatility_index": 0.0005481094506059048
+    },
+    {
+        "start_time": "2026-05-07 08:45:00",
+        "end_time": "2026-05-07 09:00:00",
+        "open_price": 2333.22,
+        "close_price": 2333.11,
+        "volatility_index": 3.427459952276557e-05
+    },
+    {
+        "start_time": "2026-05-07 09:00:00",
+        "end_time": "2026-05-07 09:15:00",
+        "open_price": 2333.11,
+        "close_price": 2334.73,
+        "volatility_index": 0.0008225340044982765
+    },
+    {
+        "start_time": "2026-05-07 09:15:00",
+        "end_time": "2026-05-07 09:30:00",
+        "open_price": 2334.73,
+        "close_price": 2330.45,
+        "volatility_index": 0.00011568866893751917
+    },
+    {
+        "start_time": "2026-05-07 09:30:00",
+        "end_time": "2026-05-07 09:45:00",
+        "open_price": 2330.45,
+        "close_price": 2327.25,
+        "volatility_index": 0.0
+    },
+    {
+        "start_time": "2026-05-07 09:45:00",
+        "end_time": "2026-05-07 10:00:00",
+        "open_price": 2327.25,
+        "close_price": 2327.84,
+        "volatility_index": 0.0002878699343484836
+    },
+    {
+        "start_time": "2026-05-07 10:00:00",
+        "end_time": "2026-05-07 10:15:00",
+        "open_price": 2327.84,
+        "close_price": 2324.54,
+        "volatility_index": 0.0006963818235745656
+    },
+    {
+        "start_time": "2026-05-07 10:15:00",
+        "end_time": "2026-05-07 10:30:00",
+        "open_price": 2324.54,
+        "close_price": 2317.19,
+        "volatility_index": 0.0002710481820411559
+    },
+    {
+        "start_time": "2026-05-07 10:30:00",
+        "end_time": "2026-05-07 10:45:00",
+        "open_price": 2317.19,
+        "close_price": 2326.79,
+        "volatility_index": 0.0015601767050963389
+    },
+    {
+        "start_time": "2026-05-07 10:45:00",
+        "end_time": "2026-05-07 11:00:00",
+        "open_price": 2326.79,
+        "close_price": 2325.57,
+        "volatility_index": 0.0003483721130272954
+    },
+    {
+        "start_time": "2026-05-07 11:00:00",
+        "end_time": "2026-05-07 11:15:00",
+        "open_price": 2325.57,
+        "close_price": 2328.41,
+        "volatility_index": 0.00015046321174472244
+    },
+    {
+        "start_time": "2026-05-07 11:15:00",
+        "end_time": "2026-05-07 11:30:00",
+        "open_price": 2328.41,
+        "close_price": 2326.95,
+        "volatility_index": 9.875610248299971e-05
+    },
+    {
+        "start_time": "2026-05-07 11:30:00",
+        "end_time": "2026-05-07 11:45:00",
+        "open_price": 2326.95,
+        "close_price": 2329.56,
+        "volatility_index": 0.00020619353841000443
+    },
+    {
+        "start_time": "2026-05-07 11:45:00",
+        "end_time": "2026-05-07 12:00:00",
+        "open_price": 2329.56,
+        "close_price": 2329.2,
+        "volatility_index": 0.00013735851000362675
+    },
+    {
+        "start_time": "2026-05-07 12:00:00",
+        "end_time": "2026-05-07 12:15:00",
+        "open_price": 2329.2,
+        "close_price": 2334.93,
+        "volatility_index": 0.00018460957222110608
+    },
+    {
+        "start_time": "2026-05-07 12:15:00",
+        "end_time": "2026-05-07 12:30:00",
+        "open_price": 2334.93,
+        "close_price": 2332.06,
+        "volatility_index": 0.00035561725300681246
+    },
+    {
+        "start_time": "2026-05-07 12:30:00",
+        "end_time": "2026-05-07 12:45:00",
+        "open_price": 2332.06,
+        "close_price": 2332.2,
+        "volatility_index": 0.00026580579885371325
+    },
+    {
+        "start_time": "2026-05-07 12:45:00",
+        "end_time": "2026-05-07 13:00:00",
+        "open_price": 2332.2,
+        "close_price": 2331.79,
+        "volatility_index": 0.00043327742195642394
+    },
+    {
+        "start_time": "2026-05-07 13:00:00",
+        "end_time": "2026-05-07 13:15:00",
+        "open_price": 2331.79,
+        "close_price": 2322.85,
+        "volatility_index": 0.0006305900521201835
+    },
+    {
+        "start_time": "2026-05-07 13:15:00",
+        "end_time": "2026-05-07 13:30:00",
+        "open_price": 2322.85,
+        "close_price": 2323.72,
+        "volatility_index": 0.0010192671598141523
+    },
+    {
+        "start_time": "2026-05-07 13:30:00",
+        "end_time": "2026-05-07 13:45:00",
+        "open_price": 2323.72,
+        "close_price": 2314.0,
+        "volatility_index": 0.0002582011128468009
+    },
+    {
+        "start_time": "2026-05-07 13:45:00",
+        "end_time": "2026-05-07 14:00:00",
+        "open_price": 2314.0,
+        "close_price": 2313.11,
+        "volatility_index": 0.00011227948956027411
+    },
+    {
+        "start_time": "2026-05-07 14:00:00",
+        "end_time": "2026-05-07 14:15:00",
+        "open_price": 2313.11,
+        "close_price": 2315.58,
+        "volatility_index": 0.00038023799441744277
+    },
+    {
+        "start_time": "2026-05-07 14:15:00",
+        "end_time": "2026-05-07 14:30:00",
+        "open_price": 2315.58,
+        "close_price": 2308.99,
+        "volatility_index": 0.0007119894711858921
+    },
+    {
+        "start_time": "2026-05-07 14:30:00",
+        "end_time": "2026-05-07 14:45:00",
+        "open_price": 2308.99,
+        "close_price": 2295.32,
+        "volatility_index": 0.0012333497779971614
+    },
+    {
+        "start_time": "2026-05-07 14:45:00",
+        "end_time": "2026-05-07 15:00:00",
+        "open_price": 2295.32,
+        "close_price": 2297.83,
+        "volatility_index": 0.0006584398029039207
+    },
+    {
+        "start_time": "2026-05-07 15:00:00",
+        "end_time": "2026-05-07 15:15:00",
+        "open_price": 2297.83,
+        "close_price": 2297.16,
+        "volatility_index": 0.0005006203338920878
+    },
+    {
+        "start_time": "2026-05-07 15:15:00",
+        "end_time": "2026-05-07 15:30:00",
+        "open_price": 2297.16,
+        "close_price": 2290.14,
+        "volatility_index": 0.000652457590256672
+    },
+    {
+        "start_time": "2026-05-07 15:30:00",
+        "end_time": "2026-05-07 15:45:00",
+        "open_price": 2290.14,
+        "close_price": 2295.2,
+        "volatility_index": 6.120245334417795e-05
+    },
+    {
+        "start_time": "2026-05-07 15:45:00",
+        "end_time": "2026-05-07 16:00:00",
+        "open_price": 2295.2,
+        "close_price": 2293.72,
+        "volatility_index": 0.0006441812586777118
+    },
+    {
+        "start_time": "2026-05-07 16:00:00",
+        "end_time": "2026-05-07 16:15:00",
+        "open_price": 2293.72,
+        "close_price": 2289.17,
+        "volatility_index": 0.0005886148801841351
+    },
+    {
+        "start_time": "2026-05-07 16:15:00",
+        "end_time": "2026-05-07 16:30:00",
+        "open_price": 2289.17,
+        "close_price": 2296.55,
+        "volatility_index": 0.0002229605665819978
+    },
+    {
+        "start_time": "2026-05-07 16:30:00",
+        "end_time": "2026-05-07 16:45:00",
+        "open_price": 2296.55,
+        "close_price": 2294.17,
+        "volatility_index": 2.1773589506723923e-05
+    },
+    {
+        "start_time": "2026-05-07 16:45:00",
+        "end_time": "2026-05-07 17:00:00",
+        "open_price": 2294.17,
+        "close_price": 2290.82,
+        "volatility_index": 0.00037946194912585884
+    },
+    {
+        "start_time": "2026-05-07 17:00:00",
+        "end_time": "2026-05-07 17:15:00",
+        "open_price": 2290.82,
+        "close_price": 2292.61,
+        "volatility_index": 0.0006684345960776827
+    },
+    {
+        "start_time": "2026-05-07 17:15:00",
+        "end_time": "2026-05-07 17:30:00",
+        "open_price": 2292.61,
+        "close_price": 2287.3,
+        "volatility_index": 0.00025311925844784255
+    },
+    {
+        "start_time": "2026-05-07 17:30:00",
+        "end_time": "2026-05-07 17:45:00",
+        "open_price": 2287.3,
+        "close_price": 2290.75,
+        "volatility_index": 0.0017466446037872618
+    },
+    {
+        "start_time": "2026-05-07 17:45:00",
+        "end_time": "2026-05-07 18:00:00",
+        "open_price": 2290.75,
+        "close_price": 2298.94,
+        "volatility_index": 4.3643346571808905e-05
+    },
+    {
+        "start_time": "2026-05-07 18:00:00",
+        "end_time": "2026-05-07 18:15:00",
+        "open_price": 2298.94,
+        "close_price": 2299.28,
+        "volatility_index": 7.394004766969609e-05
+    },
+    {
+        "start_time": "2026-05-07 18:15:00",
+        "end_time": "2026-05-07 18:30:00",
+        "open_price": 2299.28,
+        "close_price": 2298.78,
+        "volatility_index": 0.00034381909022873636
+    },
+    {
+        "start_time": "2026-05-07 18:30:00",
+        "end_time": "2026-05-07 18:45:00",
+        "open_price": 2298.78,
+        "close_price": 2294.95,
+        "volatility_index": 0.000134810743111613
+    },
+    {
+        "start_time": "2026-05-07 18:45:00",
+        "end_time": "2026-05-07 19:00:00",
+        "open_price": 2294.95,
+        "close_price": 2294.7,
+        "volatility_index": 0.0005524020791196627
+    },
+    {
+        "start_time": "2026-05-07 19:00:00",
+        "end_time": "2026-05-07 19:15:00",
+        "open_price": 2294.7,
+        "close_price": 2294.07,
+        "volatility_index": 0.0007662668437206088
+    },
+    {
+        "start_time": "2026-05-07 19:15:00",
+        "end_time": "2026-05-07 19:30:00",
+        "open_price": 2294.07,
+        "close_price": 2289.49,
+        "volatility_index": 0.00022664074826317382
+    },
+    {
+        "start_time": "2026-05-07 19:30:00",
+        "end_time": "2026-05-07 19:45:00",
+        "open_price": 2289.49,
+        "close_price": 2292.88,
+        "volatility_index": 0.0004627568082004041
+    },
+    {
+        "start_time": "2026-05-07 19:45:00",
+        "end_time": "2026-05-07 20:00:00",
+        "open_price": 2292.88,
+        "close_price": 2295.16,
+        "volatility_index": 8.717293803306436e-05
+    },
+    {
+        "start_time": "2026-05-07 20:00:00",
+        "end_time": "2026-05-07 20:15:00",
+        "open_price": 2295.16,
+        "close_price": 2294.11,
+        "volatility_index": 6.541562910211685e-05
+    },
+    {
+        "start_time": "2026-05-07 20:15:00",
+        "end_time": "2026-05-07 20:30:00",
+        "open_price": 2294.11,
+        "close_price": 2293.59,
+        "volatility_index": 0.00040516167257720337
+    },
+    {
+        "start_time": "2026-05-07 20:30:00",
+        "end_time": "2026-05-07 20:45:00",
+        "open_price": 2293.59,
+        "close_price": 2289.07,
+        "volatility_index": 0.000313956682698846
+    },
+    {
+        "start_time": "2026-05-07 20:45:00",
+        "end_time": "2026-05-07 21:00:00",
+        "open_price": 2289.07,
+        "close_price": 2288.25,
+        "volatility_index": 0.00010048494910219752
+    },
+    {
+        "start_time": "2026-05-07 21:00:00",
+        "end_time": "2026-05-07 21:15:00",
+        "open_price": 2288.25,
+        "close_price": 2285.27,
+        "volatility_index": 0.0004020100502513113
+    },
+    {
+        "start_time": "2026-05-07 21:15:00",
+        "end_time": "2026-05-07 21:30:00",
+        "open_price": 2285.27,
+        "close_price": 2292.72,
+        "volatility_index": 0.0009106511155476671
+    },
+    {
+        "start_time": "2026-05-07 21:30:00",
+        "end_time": "2026-05-07 21:45:00",
+        "open_price": 2292.72,
+        "close_price": 2289.72,
+        "volatility_index": 0.0005324372095054652
+    },
+    {
+        "start_time": "2026-05-07 21:45:00",
+        "end_time": "2026-05-07 22:00:00",
+        "open_price": 2289.72,
+        "close_price": 2286.69,
+        "volatility_index": 0.0001571757268286067
+    },
+    {
+        "start_time": "2026-05-07 22:00:00",
+        "end_time": "2026-05-07 22:15:00",
+        "open_price": 2286.69,
+        "close_price": 2286.58,
+        "volatility_index": 0.0006639729168942399
+    },
+    {
+        "start_time": "2026-05-07 22:15:00",
+        "end_time": "2026-05-07 22:30:00",
+        "open_price": 2286.58,
+        "close_price": 2285.02,
+        "volatility_index": 0.0002840909090909838
+    },
+    {
+        "start_time": "2026-05-07 22:30:00",
+        "end_time": "2026-05-07 22:45:00",
+        "open_price": 2285.02,
+        "close_price": 2282.76,
+        "volatility_index": 8.748179285200663e-05
+    },
+    {
+        "start_time": "2026-05-07 22:45:00",
+        "end_time": "2026-05-07 23:00:00",
+        "open_price": 2282.76,
+        "close_price": 2286.01,
+        "volatility_index": 3.0660067452004114e-05
+    },
+    {
+        "start_time": "2026-05-07 23:00:00",
+        "end_time": "2026-05-07 23:15:00",
+        "open_price": 2286.01,
+        "close_price": 2288.89,
+        "volatility_index": 0.00017063203857170528
+    },
+    {
+        "start_time": "2026-05-07 23:15:00",
+        "end_time": "2026-05-07 23:30:00",
+        "open_price": 2288.89,
+        "close_price": 2288.39,
+        "volatility_index": 0.00039308004419968956
+    },
+    {
+        "start_time": "2026-05-07 23:30:00",
+        "end_time": "2026-05-07 23:45:00",
+        "open_price": 2288.39,
+        "close_price": 2290.7,
+        "volatility_index": 0.0006026411403018406
+    },
+    {
+        "start_time": "2026-05-07 23:45:00",
+        "end_time": "2026-05-08 00:00:00",
+        "open_price": 2290.7,
+        "close_price": 2290.21,
+        "volatility_index": 0.00014407774959279696
+    },
+    {
+        "start_time": "2026-05-08 00:00:00",
+        "end_time": "2026-05-08 00:15:00",
+        "open_price": 2290.21,
+        "close_price": 2292.72,
+        "volatility_index": 3.056541654122835e-05
+    },
+    {
+        "start_time": "2026-05-08 00:15:00",
+        "end_time": "2026-05-08 00:30:00",
+        "open_price": 2292.72,
+        "close_price": 2289.69,
+        "volatility_index": 0.0005320772820446296
+    },
+    {
+        "start_time": "2026-05-08 00:30:00",
+        "end_time": "2026-05-08 00:45:00",
+        "open_price": 2289.69,
+        "close_price": 2286.98,
+        "volatility_index": 0.0001834493723411601
+    },
+    {
+        "start_time": "2026-05-08 00:45:00",
+        "end_time": "2026-05-08 01:00:00",
+        "open_price": 2286.98,
+        "close_price": 2285.99,
+        "volatility_index": 5.246612655696037e-05
+    },
+    {
+        "start_time": "2026-05-08 01:00:00",
+        "end_time": "2026-05-08 01:15:00",
+        "open_price": 2285.99,
+        "close_price": 2282.05,
+        "volatility_index": 0.0001795277107587978
+    },
+    {
+        "start_time": "2026-05-08 01:15:00",
+        "end_time": "2026-05-08 01:30:00",
+        "open_price": 2282.05,
+        "close_price": 2284.58,
+        "volatility_index": 0.0003810491553409845
+    },
+    {
+        "start_time": "2026-05-08 01:30:00",
+        "end_time": "2026-05-08 01:45:00",
+        "open_price": 2284.58,
+        "close_price": 2284.66,
+        "volatility_index": 7.005652686009611e-05
+    },
+    {
+        "start_time": "2026-05-08 01:45:00",
+        "end_time": "2026-05-08 02:00:00",
+        "open_price": 2284.66,
+        "close_price": 2283.98,
+        "volatility_index": 8.751356460234838e-05
+    },
+    {
+        "start_time": "2026-05-08 02:00:00",
+        "end_time": "2026-05-08 02:15:00",
+        "open_price": 2283.98,
+        "close_price": 2276.5,
+        "volatility_index": 0.0003417620021997081
+    },
+    {
+        "start_time": "2026-05-08 02:15:00",
+        "end_time": "2026-05-08 02:30:00",
+        "open_price": 2276.5,
+        "close_price": 2275.48,
+        "volatility_index": 0.0
+    },
+    {
+        "start_time": "2026-05-08 02:30:00",
+        "end_time": "2026-05-08 02:45:00",
+        "open_price": 2275.48,
+        "close_price": 2278.31,
+        "volatility_index": 3.955817909284676e-05
+    },
+    {
+        "start_time": "2026-05-08 02:45:00",
+        "end_time": "2026-05-08 03:00:00",
+        "open_price": 2278.31,
+        "close_price": 2278.0,
+        "volatility_index": 0.00011843403882005887
+    },
+    {
+        "start_time": "2026-05-08 03:00:00",
+        "end_time": "2026-05-08 03:15:00",
+        "open_price": 2278.0,
+        "close_price": 2272.03,
+        "volatility_index": 0.00015809651792397794
+    },
+    {
+        "start_time": "2026-05-08 03:15:00",
+        "end_time": "2026-05-08 03:30:00",
+        "open_price": 2272.03,
+        "close_price": 2278.14,
+        "volatility_index": 0.00011005313365297642
+    },
+    {
+        "start_time": "2026-05-08 03:30:00",
+        "end_time": "2026-05-08 03:45:00",
+        "open_price": 2278.14,
+        "close_price": 2280.08,
+        "volatility_index": 0.00030736400240627404
+    },
+    {
+        "start_time": "2026-05-08 03:45:00",
+        "end_time": "2026-05-08 04:00:00",
+        "open_price": 2280.08,
+        "close_price": 2278.04,
+        "volatility_index": 1.3159683992181037e-05
+    },
+    {
+        "start_time": "2026-05-08 04:00:00",
+        "end_time": "2026-05-08 04:15:00",
+        "open_price": 2278.04,
+        "close_price": 2282.02,
+        "volatility_index": 0.00019303494809996824
+    },
+    {
+        "start_time": "2026-05-08 04:15:00",
+        "end_time": "2026-05-08 04:30:00",
+        "open_price": 2282.02,
+        "close_price": 2282.14,
+        "volatility_index": 5.257876956910046e-05
+    },
+    {
+        "start_time": "2026-05-08 04:30:00",
+        "end_time": "2026-05-08 04:45:00",
+        "open_price": 2282.14,
+        "close_price": 2276.72,
+        "volatility_index": 0.0003550109132983703
+    },
+    {
+        "start_time": "2026-05-08 04:45:00",
+        "end_time": "2026-05-08 05:00:00",
+        "open_price": 2276.72,
+        "close_price": 2280.92,
+        "volatility_index": 5.2712034157353926e-05
+    },
+    {
+        "start_time": "2026-05-08 05:00:00",
+        "end_time": "2026-05-08 05:15:00",
+        "open_price": 2280.92,
+        "close_price": 2279.99,
+        "volatility_index": 0.0002455171204348572
+    },
+    {
+        "start_time": "2026-05-08 05:15:00",
+        "end_time": "2026-05-08 05:30:00",
+        "open_price": 2279.99,
+        "close_price": 2279.4,
+        "volatility_index": 0.00034207675676145577
+    },
+    {
+        "start_time": "2026-05-08 05:30:00",
+        "end_time": "2026-05-08 05:45:00",
+        "open_price": 2279.4,
+        "close_price": 2282.38,
+        "volatility_index": 9.214931699808027e-05
+    },
+    {
+        "start_time": "2026-05-08 05:45:00",
+        "end_time": "2026-05-08 06:00:00",
+        "open_price": 2282.38,
+        "close_price": 2275.02,
+        "volatility_index": 1.752633331597586e-05
+    },
+    {
+        "start_time": "2026-05-08 06:00:00",
+        "end_time": "2026-05-08 06:15:00",
+        "open_price": 2275.02,
+        "close_price": 2275.4,
+        "volatility_index": 0.0004479578392622141
+    },
+    {
+        "start_time": "2026-05-08 06:15:00",
+        "end_time": "2026-05-08 06:30:00",
+        "open_price": 2275.4,
+        "close_price": 2273.93,
+        "volatility_index": 0.00022862368541387568
+    },
+    {
+        "start_time": "2026-05-08 06:30:00",
+        "end_time": "2026-05-08 06:45:00",
+        "open_price": 2273.93,
+        "close_price": 2274.6,
+        "volatility_index": 1.318646541181856e-05
+    },
+    {
+        "start_time": "2026-05-08 06:45:00",
+        "end_time": "2026-05-08 07:00:00",
+        "open_price": 2274.6,
+        "close_price": 2274.22,
+        "volatility_index": 0.00025046908025117
+    },
+    {
+        "start_time": "2026-05-08 07:00:00",
+        "end_time": "2026-05-08 07:15:00",
+        "open_price": 2274.22,
+        "close_price": 2267.49,
+        "volatility_index": 0.00033880406564867904
+    },
+    {
+        "start_time": "2026-05-08 07:15:00",
+        "end_time": "2026-05-08 07:30:00",
+        "open_price": 2267.49,
+        "close_price": 2269.92,
+        "volatility_index": 0.0009513616363419075
+    },
+    {
+        "start_time": "2026-05-08 07:30:00",
+        "end_time": "2026-05-08 07:45:00",
+        "open_price": 2269.92,
+        "close_price": 2278.12,
+        "volatility_index": 0.0004012894178657689
+    },
+    {
+        "start_time": "2026-05-08 07:45:00",
+        "end_time": "2026-05-08 08:00:00",
+        "open_price": 2278.12,
+        "close_price": 2279.85,
+        "volatility_index": 0.000140471633509609
+    },
+    {
+        "start_time": "2026-05-08 08:00:00",
+        "end_time": "2026-05-08 08:15:00",
+        "open_price": 2279.85,
+        "close_price": 2280.54,
+        "volatility_index": 0.0004080629733309582
+    },
+    {
+        "start_time": "2026-05-08 08:15:00",
+        "end_time": "2026-05-08 08:30:00",
+        "open_price": 2280.54,
+        "close_price": 2280.43,
+        "volatility_index": 0.0003418983246983309
+    },
+    {
+        "start_time": "2026-05-08 08:30:00",
+        "end_time": "2026-05-08 08:45:00",
+        "open_price": 2280.43,
+        "close_price": 2284.26,
+        "volatility_index": 0.00012717290252417524
+    },
+    {
+        "start_time": "2026-05-08 08:45:00",
+        "end_time": "2026-05-08 09:00:00",
+        "open_price": 2284.26,
+        "close_price": 2282.39,
+        "volatility_index": 8.317755781939162e-05
+    },
+    {
+        "start_time": "2026-05-08 09:00:00",
+        "end_time": "2026-05-08 09:15:00",
+        "open_price": 2282.39,
+        "close_price": 2288.14,
+        "volatility_index": 0.0002540027327190275
+    },
+    {
+        "start_time": "2026-05-08 09:15:00",
+        "end_time": "2026-05-08 09:30:00",
+        "open_price": 2288.14,
+        "close_price": 2286.39,
+        "volatility_index": 0.0003103621620440533
+    },
+    {
+        "start_time": "2026-05-08 09:30:00",
+        "end_time": "2026-05-08 09:45:00",
+        "open_price": 2286.39,
+        "close_price": 2284.48,
+        "volatility_index": 4.369349884347784e-06
+    },
+    {
+        "start_time": "2026-05-08 09:45:00",
+        "end_time": "2026-05-08 10:00:00",
+        "open_price": 2284.48,
+        "close_price": 2282.98,
+        "volatility_index": 5.690597819174581e-05
+    },
+    {
+        "start_time": "2026-05-08 10:00:00",
+        "end_time": "2026-05-08 10:15:00",
+        "open_price": 2282.98,
+        "close_price": 2281.43,
+        "volatility_index": 2.628938478455023e-05
+    },
+    {
+        "start_time": "2026-05-08 10:15:00",
+        "end_time": "2026-05-08 10:30:00",
+        "open_price": 2281.43,
+        "close_price": 2282.38,
+        "volatility_index": 0.0001884526720836721
+    },
+    {
+        "start_time": "2026-05-08 10:30:00",
+        "end_time": "2026-05-08 10:45:00",
+        "open_price": 2282.38,
+        "close_price": 2289.04,
+        "volatility_index": 8.762629139180689e-06
+    },
+    {
+        "start_time": "2026-05-08 10:45:00",
+        "end_time": "2026-05-08 11:00:00",
+        "open_price": 2289.04,
+        "close_price": 2286.64,
+        "volatility_index": 0.0005334499344118449
+    },
+    {
+        "start_time": "2026-05-08 11:00:00",
+        "end_time": "2026-05-08 11:15:00",
+        "open_price": 2286.64,
+        "close_price": 2289.56,
+        "volatility_index": 0.0003672628858993887
+    },
+    {
+        "start_time": "2026-05-08 11:15:00",
+        "end_time": "2026-05-08 11:30:00",
+        "open_price": 2289.56,
+        "close_price": 2291.59,
+        "volatility_index": 2.620991521085081e-05
+    },
+    {
+        "start_time": "2026-05-08 11:30:00",
+        "end_time": "2026-05-08 11:45:00",
+        "open_price": 2291.59,
+        "close_price": 2289.25,
+        "volatility_index": 9.59709644210438e-05
+    },
+    {
+        "start_time": "2026-05-08 11:45:00",
+        "end_time": "2026-05-08 12:00:00",
+        "open_price": 2289.25,
+        "close_price": 2294.14,
+        "volatility_index": 0.0001791261266379518
+    },
+    {
+        "start_time": "2026-05-08 12:00:00",
+        "end_time": "2026-05-08 12:15:00",
+        "open_price": 2294.14,
+        "close_price": 2292.53,
+        "volatility_index": 0.00016562425087718324
+    },
+    {
+        "start_time": "2026-05-08 12:15:00",
+        "end_time": "2026-05-08 12:30:00",
+        "open_price": 2292.53,
+        "close_price": 2292.2,
+        "volatility_index": 0.00013962945832490803
+    },
+    {
+        "start_time": "2026-05-08 12:30:00",
+        "end_time": "2026-05-08 12:45:00",
+        "open_price": 2292.2,
+        "close_price": 2290.34,
+        "volatility_index": 0.0003450881722120158
+    },
+    {
+        "start_time": "2026-05-08 12:45:00",
+        "end_time": "2026-05-08 13:00:00",
+        "open_price": 2290.34,
+        "close_price": 2283.78,
+        "volatility_index": 6.110495211997247e-05
+    }
+]
